@@ -2,7 +2,11 @@
 title: Nixies Lake
 description: Lago con cinco zonas elementales para nivel 700 o más. Para entrar a la zona del jefe Nix hace falta un Spirit Nixie's Shard.
 weight: 20
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
+=======
+seasons: [s21, s20]
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [lago, nix, elemental, spirit nixie's shard, la cleon, ruud]
@@ -11,12 +15,20 @@ stats:
     value: Nivel 700
   - label: Tipo de zona
     value: Zona elemental (5 zonas) y zona de jefe
+<<<<<<< HEAD
 related: [la-cleon, ferea, deep-dungeon, nix]
+=======
+related: [la-cleon, ferea, deep-dungeon]
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Resumen
 
+<<<<<<< HEAD
 Nixies Lake se añadió en la Season 12 EP1 y está pensado para personajes Master Level. Es un mapa grande con **cinco zonas**, cada una con monstruos de un elemento distinto, y una zona reservada para el jefe **Nix**.
+=======
+Nixies Lake se añadió en la Season 12 EP1. Es un mapa grande con **cinco zonas**, cada una con monstruos de un elemento distinto, y una zona reservada para el jefe **Nix**.
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Acceso
 
@@ -26,6 +38,7 @@ Nixies Lake se añadió en la Season 12 EP1 y está pensado para personajes Mast
 
 Dentro hay dos portales para moverse más rápido: (66, 114) y (145, 95).
 
+<<<<<<< HEAD
 ## Monstruos
 
 Los tres monstruos aparecen en las cinco zonas, cada vez con el elemento de esa zona.
@@ -77,5 +90,18 @@ Nix suelta **un objeto por cada personaje vivo** en la zona en el momento de su 
 - [Guía Mu Online · Mapa Nixies Lake](https://guiamuonline.com/mapas-mu-online/mapas-level-master/nixieslake-mapa)
 - [Guía Mu Online · Monstruos de Nixies Lake](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/nixieslakemonstruos)
 - [Guía Mu Online · Evento Nix](https://guiamuonline.com/eventos-mu-online/evento-boss/nix)
+=======
+## Zona del jefe
+
+- Hace falta un **Spirit Nixie's Shard**, que se compra con Ruud a **Priest James** (Elveland 32, 238, o Event Square 216, 55).
+- Si entras en party, **todos** los miembros deben llevar uno.
+
+## Monstruos
+
+Paraca, Bass, Vasuki y el jefe **Nix**. Estadísticas: {{< pendiente >}}
+
+## Fuentes
+
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [Guías MU · Nixies Lake](https://guiasmu.com/nixies-lake/)
 - [Guías MU · Mapa Nixies Lake](https://guiasmu.com/nixies-mapa/)

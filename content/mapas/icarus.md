@@ -2,7 +2,11 @@
 title: Icarus
 description: Mundo celeste sobre Devias al que solo se entra con alas o montura voladora. Hogar del Phoenix of Darkness.
 weight: 9
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
+=======
+seasons: [s21, s20]
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [cielo, alas, dinorant, phoenix of darkness, loch's feather, lost tower]
@@ -37,6 +41,7 @@ Es uno de los mapas más duros de la etapa clásica y el lugar donde vive el **P
 
 ## Monstruos
 
+<<<<<<< HEAD
 | Monstruo | Nivel | Vida | Daño | Defensa | Tasa de defensa |
 |---|---|---|---|---|---|
 | Alquamos | 75 | 11.500 | 255 – 290 | 195 | 125 |
@@ -60,6 +65,18 @@ Es uno de los mapas más duros de la etapa clásica y el lugar donde vive el **P
 - **Phantom Knight:** espíritus de caballeros caídos en el camino del cielo, creados por Lugard a partir de almas humanas.
 - **Great Drakan:** un Drakan que ha vivido unos 50 años. Lo rodea un aura rojiza que se oscurece con la edad.
 - **Phoenix of Darkness:** el ave que monta la reina de la noche, guardiana del camino del cielo. Cargada de energía oscura, ataca con ondas eléctricas.
+=======
+| Monstruo | Nivel | Daño | Defensa | Tasa de defensa |
+|---|---|---|---|---|
+| Alquamos | 75 | 255 – 290 | 195 | 125 |
+| Mega Crust | Pendiente | Pendiente | Pendiente | Pendiente |
+| Queen Rainer | Pendiente | Pendiente | Pendiente | Pendiente |
+| Drakan | Pendiente | Pendiente | Pendiente | Pendiente |
+| Alpha Crust | Pendiente | Pendiente | Pendiente | Pendiente |
+| Phantom Knight | Pendiente | Pendiente | Pendiente | Pendiente |
+| Great Drakan | 100 | 670 – 760 | 500 | 305 |
+| **Phoenix of Darkness** (jefe) | 108 | 1.100 – 1.200 | 600 | 350 |
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Drops destacados
 
@@ -73,9 +90,16 @@ Desde la Season 15 EP2 existe **Crimson Flame Icarus**, una versión elemental d
 
 ## Fuentes
 
+<<<<<<< HEAD
 - [Guía Mu Online · Mapa Icarus](https://guiamuonline.com/mapas-mu-online/mapas-level-normal/mapa-icarus)
 - [Guía Mu Online · Monstruos de Icarus](https://guiamuonline.com/monstruos-mu-online/monstruos-level-normal/icarus)
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online Fanz · Icarus](https://muonlinefanz.com/tools/maps/data/mapdb/Icarus.php)
 - [Guía Mu Online · Mapa Icarus](https://guiamu.com/mapas-mu-online/mapas-level-normal/mapa-icarus-1.htm)
 - [Guías MU · Monstruos de Icarus](https://guiasmu.com/tag/icarus/)
 - [Almacén Gamer TV · Icarus](https://almacengamertv.com/icarus/)
+<<<<<<< HEAD
+=======
+- [Guía Mu Online · Crimson Flame Icarus](https://www.guiamuonline.com/crimson-flame-icarus-mapa)
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

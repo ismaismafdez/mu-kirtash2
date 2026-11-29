@@ -2,9 +2,15 @@
 title: Quests diarias
 description: Misiones diarias del gremio de mercenarios, distintas según el día de la semana. Se empiezan con Tercia en Devias.
 weight: 9
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
+=======
+seasons: [s21, s20]
+status: demo
+updated: "2026-09"
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [diarias, daily, tercia, mercenarios, letter of request, kalima, zyro, acheron]
 stats:
   - label: Nivel requerido
@@ -25,7 +31,11 @@ Las quests diarias las gestiona el **gremio de mercenarios**. Cambian según el 
 | Serie | Nivel |
 |---|---|
 | Quest 1 | 350 – 400 |
+<<<<<<< HEAD
 | Quest 2 | Más de 400 (Master Level) |
+=======
+| Quest 2 | 400 – 699 |
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Pasos
 
@@ -34,6 +44,7 @@ Las quests diarias las gestiona el **gremio de mercenarios**. Cambian según el 
 3. Paga **500.000 de zen** para recibir la **Lv. 1 Letter of Request**.
 4. Haz clic derecho sobre la carta para recibir la misión del día.
 
+<<<<<<< HEAD
 ### Quest 1 (nivel 350 – 400)
 
 Todos los días hay que pasar por la oficina del gremio de Tercia y depositar **1.500.000 de zen**. Después llega la misión del día, que suele empezar con un aviso para ir a ver a un NPC (sin recompensa) y una charla con él (**5.000 de experiencia**):
@@ -72,3 +83,24 @@ Experiencia, zen, contribución Gens y cajas de colores (Red, Green y Purple Box
 
 - [Guía Mu Online · Quest Diarias (S12 EP1)](https://guiamuonline.com/quest-mu-online/quest-season-s12/quest-diarias-s12-ep1)
 - [Guía Mu Online · Quest Diarias (Season 6)](https://guiamuonline.com/quest-mu-online/quest-season-s12/quest-diarias-season-6)
+=======
+### Ejemplos por día (Quest 1)
+
+| Día | Misión | Recompensa |
+|---|---|---|
+| Lunes | Ir a ver a Priestess Beina en Kalima 6 (10, 28) y hablar con ella | 5.000 de experiencia |
+| Lunes | Matar 100 monstruos en Kalima 7 | 1.000.000 de experiencia y 1 Red Box |
+| Martes | Ir a ver al Wandering Merchant Zyro en Lorencia y en Noria | Pendiente |
+| Miércoles a domingo | Pendiente | Pendiente |
+
+Desde la Season 12 EP2, los personajes de nivel 401 a 1200 tienen también misiones diarias en Acheron con el NPC Deruvish.
+
+## Recompensas
+
+Experiencia, cajas con objetos al azar y, en algunas misiones, jewels.
+
+## Fuentes
+
+- [Guía Mu Online · Quest Diarias (S12 EP1)](https://www.guiamuonline.com/quest-season-12ep1-diarias)
+- [Guía Mu Online · Quest Diarias (Season 6)](https://www.guiamuonline.com/quest-season-12ep1-diarias/quest-diarias-s6)
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

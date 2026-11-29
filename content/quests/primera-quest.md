@@ -2,9 +2,15 @@
 title: 1.ª Quest de Evolución
 description: Primera evolución de clase a nivel 150 con Sebina the Priest en Devias. Dos misiones de búsqueda de objetos.
 weight: 2
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
+=======
+seasons: [s21, s20]
+status: demo
+updated: "2026-09"
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [primera quest, 1er quest, sebina, sevina, scroll of emperor, broken sword, tear of elf, soul of wizard, abyssal eye, blade knight, soul master, muse elf]
 stats:
   - label: Nivel requerido
@@ -49,7 +55,11 @@ Todas las clases buscan el **Scroll of Emperor**. No depende de un número concr
 | Atlans | Vepar, Valkyrie |
 | Lost Tower | Shadow, Poison Shadow, Cursed Wizard, Death Cow, Devil |
 
+<<<<<<< HEAD
 No hay límite de tiempo ni de monstruos. El pergamino no se puede comerciar, vender ni robar. Llévalo a Sebina para completar la misión.
+=======
+El pergamino no se puede comerciar, vender ni robar. Llévalo a Sebina para completar la misión.
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ### Misión 2: objeto de clase
 
@@ -72,7 +82,11 @@ Caen de estos monstruos:
 
 Tampoco se pueden comprar ni intercambiar. Entrégalo a Sebina y el personaje evoluciona.
 
+<<<<<<< HEAD
 El objeto de la misión 2 cae de **cualquier monstruo** de Lost Tower, Atlans y Tarkan (los de la tabla son los más habituales) y **se puede conseguir en party**.
+=======
+{{< nota >}}Las fuentes no coinciden sobre si el objeto de la misión 2 se puede conseguir en party. Si no te cae, prueba a cazar sin grupo.{{< /nota >}}
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Recompensas
 
@@ -83,6 +97,10 @@ El objeto de la misión 2 cae de **cualquier monstruo** de Lost Tower, Atlans y 
 
 ## Fuentes
 
+<<<<<<< HEAD
 - [Guía Mu Online · 1er Quest de Evolución](https://guiamuonline.com/quest-mu-online/1er-quest)
+=======
+- [Guía Mu Online · 1er Quest de Evolución](https://www.guiamuonline.com/1er-quest)
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online Wiki (Fandom) · Guía de la 1ra Quest](https://muonline.fandom.com/es/wiki/Gu%C3%ADa_de_la_1ra_Quest)
 - [GuíaMU · Primera Quest](https://guiamu.com/primera-quest/)

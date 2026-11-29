@@ -2,7 +2,11 @@
 title: Quests de Gens
 description: Misiones repetibles para miembros de una familia Gens (Duprian o Vanert). Dan experiencia, pociones y puntos de contribución.
 weight: 14
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
+=======
+seasons: [s21, s20]
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [gens, duprian, vanert, contribucion, pvp, vulcanus, steward]
@@ -52,4 +56,8 @@ Experiencia, pociones y 5 puntos de contribución Gens por misión.
 
 ## Fuentes
 
+<<<<<<< HEAD
 - [Guía Mu Online · Quest Gens](https://guiamuonline.com/quest-mu-online/quest-gens)
+=======
+- [Guía Mu Online · Quest Gens](https://www.guiamuonline.com/quest-gens)
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

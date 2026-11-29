@@ -2,9 +2,15 @@
 title: Quests de Acheron
 description: Misiones del NPC Deruvish en Acheron. Las únicas dan Errtel, Mithril y Elemental Rune; las repetibles, experiencia y zen.
 weight: 10
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
+=======
+seasons: [s21, s20]
+status: demo
+updated: "2026-09"
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [acheron, deruvish, errtel, mithril, elemental rune, pentagram]
 stats:
   - label: Nivel requerido
@@ -37,11 +43,14 @@ En Acheron, el NPC **Deruvish** ofrece misiones ligadas al sistema elemental. Un
 | Spirit Survivor Adniel | Conseguir 1 Elemental Powder | 1.000.000 de experiencia y 1 Elemental Rune |
 | Secrets of the Acheron Monsters | Matar 20 Elemental Beast | 1.000.000 de experiencia y 1 Errtel of Blessing |
 | Change of Acheron Island | Matar 30 Devil Fairy | 1.000.000 de experiencia y 1 Mithril |
+<<<<<<< HEAD
 | Ubaid's Gatekeeper | Matar 30 Elemental Beast | 1.000.000 de experiencia y 1 Mithril |
 | Discovery of a New Clue | Matar 30 Elemental Knight | 1.000.000 de experiencia y 1 Elemental Powder |
 | Eliminate Ubaid Devil Fairy | Matar 30 Ubaid Devil Fairy | 1.000.000 de experiencia y 1 Mithril |
 | Eliminate Ubaid Elemental Beasts | Matar 30 Ubaid Elemental Beast | 200.000 de experiencia y 1 Elemental Powder |
 | Attack of Ubaid Elemental Knight | Matar 30 Ubaid Elemental Knight | 200.000 de experiencia y 1 Elemental Rune |
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ### Misiones repetibles
 
@@ -50,6 +59,7 @@ En Acheron, el NPC **Deruvish** ofrece misiones ligadas al sistema elemental. Un
 | 300 – 329 | Matar 50 Devil Fairy | 400.000 de experiencia y 100.000 de zen |
 | 330 – 359 | Matar 50 Elemental Beast | 400.000 de experiencia y 100.000 de zen |
 | 360 – 399 | Matar 50 Elemental Knight | 400.000 de experiencia y 100.000 de zen |
+<<<<<<< HEAD
 | 400 – 419 | Matar 50 Ubaid Devil Fairy | 600.000 de experiencia y 100.000 de zen |
 | 420 – 439 | Matar 50 Ubaid Elemental Beast | 600.000 de experiencia y 100.000 de zen |
 | 440 – 459 | Matar 50 Ubaid Elemental Knight | 600.000 de experiencia y 100.000 de zen |
@@ -93,6 +103,10 @@ Las diarias de Master Level pedían cazar jefes elementales, y cada una daba 1.0
 | Viernes | 30 Hellraiser |
 | Sábado | 10 Salamander, 10 Sylphid y 10 Hellraiser |
 | Domingo | 10 Undine, 10 Gnome y 10 Hellraiser |
+=======
+
+Hay más misiones para niveles superiores: {{< pendiente >}}
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Recompensas
 
@@ -104,5 +118,9 @@ Materiales del sistema elemental (Errtel, Mithril y Elemental Rune), experiencia
 
 ## Fuentes
 
+<<<<<<< HEAD
 - [Guía Mu Online · Quest de Acheron (S12 EP2)](https://guiamuonline.com/quest-mu-online/quest-acheron-s12/quest-de-acheron-s12-ep2)
 - [Guía Mu Online · Quest de Acheron (eX700)](https://www.guiamuonline.com/quest-mu-online/quest-acheron-s12/quest-acheron-ex700)
+=======
+- [Guía Mu Online · Quest Acheron (S12 EP2)](https://www.guiamuonline.com/quest-mu-online/quest-acheron-s12)
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

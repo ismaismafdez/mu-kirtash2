@@ -2,9 +2,15 @@
 title: Quest semanal
 description: Misiones semanales del Shadow Phantom Soldier que se completan jugando Chaos Castle, Blood Castle y Devil Square. Premio en jewels.
 weight: 8
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
+=======
+seasons: [s21, s20]
+status: demo
+updated: "2026-09"
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [semanal, weekly, shadow phantom soldier, jewels, heroic]
 stats:
   - label: Nivel requerido
@@ -27,6 +33,7 @@ Desde la Season 12 EP2 hay quests **semanales** que se completan jugando los eve
 
 ## Pasos
 
+<<<<<<< HEAD
 Según tu nivel te toca una serie de **tres misiones**, una por evento: Chaos Castle, Blood Castle y Devil Square.
 
 | Serie | Nivel | Chaos Castle | Blood Castle | Devil Square |
@@ -76,3 +83,33 @@ Cada serie pedía un Chaos Castle, un Blood Castle y un Devil Square concretos, 
 
 - [Guía Mu Online · Quest Semanal (S12 EP1)](https://guiamuonline.com/quest-mu-online/quest-semanal-s12/quest-semanal-s12-ep1)
 - [Guía Mu Online · Quest Semanal (Season 6)](https://www.guiamuonline.com/quest-mu-online/quest-semanal-s12/quest-semanal-season-6)
+=======
+Cada semana te toca una serie de tres misiones según tu nivel:
+
+| Serie | Nivel | Misiones |
+|---|---|---|
+| Heroic Qualities | 200 – 299 | Matar 5 guardias en Chaos Castle, completar Blood Castle y completar Devil Square |
+| Heroic Courage | 300 – 399 | Matar 10 guardias en Chaos Castle, completar Blood Castle y completar Devil Square |
+| Heroic Fighting Spirit | 400 – 459 | Matar 20 guardias en Chaos Castle, y más misiones pendientes de verificar |
+| Pendiente | 460 – 649 | Pendiente |
+| Heroic Tenacity | 650 – 769 | Completar Chaos Castle, Blood Castle y Devil Square |
+| Final Test to become a Hero | 770 – 1200 | Completar Chaos Castle, Blood Castle y Devil Square |
+
+## Recompensas
+
+Al terminar cada serie recibes **un objeto al azar** de una lista que crece con el nivel. Algunos ejemplos:
+
+| Serie | Posibles premios |
+|---|---|
+| Heroic Qualities | Jewel of Chaos |
+| Heroic Courage | Jewel of Chaos, Jewel of Harmony |
+| Heroic Fighting Spirit | Jewel of Chaos, Jewel of Life |
+| Heroic Tenacity | 2 Jewel of Soul, Jewel of Life, Jewel of Harmony |
+| Final Test to become a Hero | Jewel of Bless |
+
+Lista completa de premios: {{< pendiente >}}
+
+## Fuentes
+
+- [Guía Mu Online · Quest Semanal (S12 EP2)](https://www.guiamuonline.com/quest-semanal-mu/quest-semanal-s12-ep2)
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

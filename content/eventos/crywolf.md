@@ -2,6 +2,7 @@
 title: Crywolf
 description: Defensa semanal de la fortaleza de Crywolf contra Balgass. Las elfas mantienen los altares y el resto las protege.
 weight: 4
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
@@ -11,6 +12,15 @@ stats:
     value: Semanal (miércoles, 21:30)
   - label: Duración
     value: 30 minutos
+=======
+seasons: [s21, s20]
+status: demo
+updated: "2026-09"
+tags: [balgass, fortaleza, estatua del lobo, altares, elfa, valley of loren, semanal]
+stats:
+  - label: Frecuencia
+    value: Semanal
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
   - label: Tipo de evento
     value: Defensa cooperativa
   - label: Requisito clave
@@ -27,6 +37,7 @@ El objetivo es defender la estatua y, si se puede, derrotar a Balgass.
 ## Acceso
 
 - Andando desde Valley of Loren (coordenadas 164, 35).
+<<<<<<< HEAD
 - Nivel mínimo para entrar en el mapa: 10 (7 para Magic Gladiator y Dark Lord). Otras fuentes indican nivel 100.
 - Durante el evento no se puede usar el comando warp ni el teletransporte (tecla **M**).
 
@@ -45,19 +56,45 @@ Cada **miércoles** de **21:30 a 22:00** (hora del servidor), en todos los servi
 
 ## Mecánica
 
+=======
+- Con el teletransporte (tecla **M**).
+
+## Horarios
+
+Una vez por semana, pero el día y la hora dependen del servidor: {{< pendiente >}}
+
+La duración también varía entre versiones (de 15 a 30 minutos según la fuente).
+
+## Mecánica
+
+### Fases
+
+1. **Aviso:** se anuncia en todos los servidores que el evento va a empezar.
+2. **Contrato:** las elfas se colocan en los altares y enlazan con la estatua.
+3. **Ataque de los soldados:** las tropas de Balgass intentan matar a las elfas de los altares.
+4. **Ataque de Balgass:** en los últimos 5 minutos, Balgass va directo a por la estatua. Puede aturdir a muchos jugadores a la vez.
+
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ### Los altares
 
 Alrededor de la estatua hay **5 altares**. Mientras estén activos, dan un escudo protector a la estatua.
 
+<<<<<<< HEAD
 - Solo las **elfas de nivel 350 o superior** pueden enlazar con un altar (hacer un **contrato**).
 - Una elfa enlazada **no puede moverse ni atacar**: si se mueve, se aleja del altar o muere, el contrato se rompe.
 - Cada altar admite como mucho **2 contratos**. Si se pierden los dos, el altar queda destruido (aparece agrietado y gris).
 - El contrato empieza a proteger la estatua 5 minutos después de validarse.
 - El escudo de la estatua empieza en 0 y sube con la vida de las elfas enlazadas. Cuando ellas reciben daño, la estatua también lo pierde.
+=======
+- Solo las **elfas de nivel 350 o superior** pueden enlazar con un altar.
+- Una elfa enlazada **no puede moverse ni atacar**: si se mueve, ataca o muere, el enlace se rompe.
+- Cada altar admite como mucho **2 intentos**. Si se pierden los dos, el altar queda destruido (se vuelve rojo).
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - Si al empezar la batalla ningún altar tiene una elfa enlazada, el evento se pierde automáticamente.
 
 {{< consejo >}}El papel del resto de clases es proteger a las elfas: son el objetivo prioritario de las tropas de Balgass.{{< /consejo >}}
 
+<<<<<<< HEAD
 ### El ejército de Balgass
 
 | Unidad | Papel | Quién la forma |
@@ -75,12 +112,15 @@ Alrededor de la estatua hay **5 altares**. Mientras estén activos, dan un escud
 | **Death Spirit** | Absorbe el maná y el AG, y te impide usar magia con libertad. |
 | **Death Trineo** | Arma de asedio que dispara proyectiles con daño en área. |
 
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ### Durante el evento
 
 - El pueblo deja de ser zona segura y pasa a ser zona de combate.
 - No se puede usar la tienda personal ni hablar con los NPCs.
 - Si mueres, reapareces en una zona segura del propio mapa.
 
+<<<<<<< HEAD
 ### Lo que verás en pantalla
 
 - **Indicador de cada altar:** contratos que le quedan (2, 1 o ninguno), o una grieta gris si está destruido.
@@ -88,10 +128,13 @@ Alrededor de la estatua hay **5 altares**. Mientras estén activos, dan un escud
 - **Contador de Dark Elf:** cuántas siguen vivas y cuántas han caído.
 - **Vida de Balgass** cuando aparece.
 
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Victoria y derrota
 
 | Resultado | Condición |
 |---|---|
+<<<<<<< HEAD
 | Victoria | Al final queda al menos un altar y la estatua protegidos, o Balgass es derrotado |
 | Derrota | Todos los altares quedan destruidos sin ningún contrato válido y Balgass sigue vivo |
 
@@ -177,6 +220,24 @@ Además hay una bonificación de experiencia según el número de participantes.
 - [Guía Mu Online · Evento Crywolf](https://guiamuonline.com/eventos-mu-online/crywolf)
 - [Guía Mu Online · Mapa Crywolf](https://guiamuonline.com/mapas-mu-online/mapas-level-master/crywolf)
 - [Guía Mu Online · Monstruos de Crywolf](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/crywolf)
+=======
+| Victoria | Al final queda al menos un altar activo y la estatua en pie, o Balgass es derrotado |
+| Derrota | Todos los altares quedan destruidos, o no se mantiene ningún contrato hasta el final |
+
+## Monstruos
+
+Hammer Scout, Lance Scout, Bow Scout, Werewolf, Balram, Soram, Death Spirit, Dark Elf y el jefe **Balgass**.
+
+Estadísticas: {{< pendiente >}}
+
+## Recompensas
+
+{{< pendiente >}}
+
+## Fuentes
+
+- [Guía Mu Online · Evento Crywolf](https://www.guiamuonline.com/crywolf-evento)
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [Infinity MU Wiki · Crywolf Event](https://wiki.infinitymu.net/index.php?title=Crywolf_Event)
 - [MU Dream · Crywolf Fortress](https://mudream.online/about/events/balgass)
 - [Guías MU · Crywolf](https://guiasmu.com/tag/crywolf/)

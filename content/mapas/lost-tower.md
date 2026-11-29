@@ -2,7 +2,11 @@
 title: Lost Tower
 description: Torre de siete pisos al norte del continente, con monstruos de nivel medio y el Balrog. No tiene NPCs.
 weight: 6
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
+=======
+seasons: [s21, s20]
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [losttower, torre, pisos, balrog, death cow, devias]
@@ -18,7 +22,11 @@ related: [dungeon, devias, atlans, devil-square]
 
 ## Resumen
 
+<<<<<<< HEAD
 Lost Tower es una enorme torre de **siete pisos** en el norte del continente, cerca de la entrada de Dungeon. Nadie sabe quién la construyó. Además de la entrada principal, tiene una entrada secreta en lo más profundo de Devias. Cada piso tiene sus propios demonios, más fuertes cuanto más se sube; en el tercero esperan los magos que eligieron la oscuridad. El mapa no tiene NPCs, así que conviene llegar con pociones de sobra.
+=======
+Lost Tower es una enorme torre de **siete pisos** en el norte del continente, cerca de la entrada de Dungeon. Cada piso tiene sus propios monstruos, más fuertes cuanto más se sube. El mapa no tiene NPCs, así que conviene llegar con pociones de sobra.
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Acceso
 
@@ -27,6 +35,7 @@ Lost Tower es una enorme torre de **siete pisos** en el norte del continente, ce
 | 1 – 5 | Nivel 40 | Nivel 50 |
 | 6 – 7 | Nivel 60 | Nivel 70 |
 
+<<<<<<< HEAD
 En versiones antiguas del juego los requisitos eran mucho más altos:
 
 | Piso | Nivel (versión antigua) | Teletransporte |
@@ -73,6 +82,22 @@ En versiones antiguas del juego los requisitos eran mucho más altos:
 - **Death Knight:** caballero oscuro que vendió su vida al Balrog a cambio de poder. Su arma favorita es la espada.
 - **Death Gorgon:** criatura que vive en el fuego. Lleva armadura llameante y hacha de media luna, y lanza bolas de fuego.
 - **Balrog:** el señor de la cima de la torre. Viste armadura roja, lleva una enorme guadaña y lanza magia de fuego.
+=======
+{{< nota >}}En versiones antiguas del juego los requisitos eran mucho más altos: nivel 80 para el primer piso y hasta 120 para el séptimo, con un coste de teletransporte de 5.000 a 8.000 de zen según el piso.{{< /nota >}}
+
+## Monstruos
+
+| Monstruo | Nivel | Vida | Daño | Defensa | Pisos |
+|---|---|---|---|---|---|
+| Shadow | 47 | 2.800 | 148 – 153 | 78 | 1 – 2 |
+| Poison Shadow | 50 | 3.500 | 155 – 160 | 85 | Pendiente |
+| Cursed Wizard | 54 | 4.000 | 160 – 170 | 95 | 2 – 3 |
+| Death Cow | 57 | 4.500 | Hasta 180 | 110 | Pendiente |
+| Devil | 60 | 5.000 | Hasta 195 | 115 | Pendiente |
+| Death Knight | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+| Death Gorgon | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+| Balrog | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Consejos
 
@@ -80,8 +105,11 @@ En versiones antiguas del juego los requisitos eran mucho más altos:
 
 ## Fuentes
 
+<<<<<<< HEAD
 - [Guía Mu Online · Mapa Lost Tower](https://guiamuonline.com/mapas-mu-online/mapas-level-normal/losttower)
 - [Guía Mu Online · Monstruos de Lost Tower](https://guiamuonline.com/monstruos-mu-online/monstruos-level-normal/losttower)
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online Fanz · Lost Tower](https://muonlinefanz.com/tools/maps/data/mapdb/Lost%20Tower.php)
 - [Guías MU · Mapa Lost Tower](https://guiasmu.com/mapa-loss-tower/)
 - [Almacén Gamer TV · Spots de Lost Tower](https://almacengamertv.com/spot-losttower/)

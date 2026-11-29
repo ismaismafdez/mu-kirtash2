@@ -2,9 +2,15 @@
 title: Fairy Elf
 description: "Arquera y soporte del grupo: cura, da buffs de daño y defensa o ataca a distancia. Evoluciona hasta Royal Elf."
 weight: 3
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
+=======
+seasons: [s21, s20]
+status: demo
+updated: "2026-09"
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [elf, elfa, muse elf, high elf, noble elf, royal elf, arco, soporte, buffs, energia, agilidad]
 stats:
   - label: Tipo de combate
@@ -15,21 +21,29 @@ stats:
     value: "Media"
   - label: Rol en grupo
     value: "Soporte con buffs y cura, o daño a distancia"
+<<<<<<< HEAD
 related: [fairy-elf-skills, quest-evolucion, crywolf, illusion-temple]
+=======
+related: [quest-evolucion, crywolf, illusion-temple]
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Introducción
 
 La Fairy Elf es la clase de apoyo por excelencia: cura al grupo y le da buffs de daño y defensa. También puede jugarse como arquera, atacando desde lejos. Empieza en Noria.
 
+<<<<<<< HEAD
 La única clase femenina de MU, con las orejas puntiagudas de su raza. Combina rasgos de guerrera y de sacerdotisa: dispara varias flechas a la vez desde lejos, da buffs, cura y puede invocar monstruos. Físicamente es más débil que los guerreros.
 
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Datos
 
 | Dato | Valor |
 |---|---|
 | Creación | Libre |
 | Ciudad inicial | Noria |
+<<<<<<< HEAD
 | Puntos por nivel | 5 (6 tras la 2.ª quest) |
 | Estadísticas iniciales | Fuerza 22, Agilidad 25, Vitalidad 20, Energía 15 |
 | Armas | Arcos y ballestas. |
@@ -85,12 +99,19 @@ Desde la Season 9 EP2, al pasar ciertos valores de una estadística se gana un b
 |---|---|
 | Season 12 EP2 | La velocidad de ataque máxima queda limitada a 275. |
 
+=======
+| Puntos por nivel | 5 por nivel (6 tras la 2.ª quest) |
+| Estadísticas iniciales | Fuerza 22, Agilidad 25, Vitalidad 20, Energía 15 |
+| Armas | Arcos y ballestas. |
+
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Build
 
 Hay dos formas de jugarla. La **elfa de Agilidad** reparte casi todo en Agilidad, que sube el daño con arco y la velocidad. La **elfa de Energía** prioriza la Energía para que sus buffs y curas sean más potentes: es la que más se busca en party.
 
 {{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
 
+<<<<<<< HEAD
 ### Formas de jugarlo
 
 | Build | Cómo es |
@@ -104,10 +125,13 @@ Hay dos formas de jugarla. La **elfa de Agilidad** reparte casi todo en Agilidad
 - Fairy Elf, Dark Knight y Dark Wizard
 - Fairy Elf, Dark Wizard y Grow Lancer
 
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Skills
 
 Habilidades más conocidas: Heal (cura), Greater Defense y Greater Damage (buffs de defensa y daño para el grupo), Triple Shot (varias flechas a la vez) y habilidades para invocar monstruos que luchan a su lado.
 
+<<<<<<< HEAD
 - Sus skills de apoyo se aprenden con orbs y son de tres tipos: buffs de daño, buffs de defensa y curación.
 - Puede invocar monstruos, más débiles que los del Dark Lord.
 
@@ -127,6 +151,12 @@ Habilidades más conocidas: Heal (cura), Greater Defense y Greater Damage (buffs
 | Wing of Illusion | High Elf | Master Level |
 | Wing of Celestial Body | Noble Elf | 800 (4.ª quest) |
 | Wings of Illusion | Quinta clase | 1200 (5.ª quest) |
+=======
+## Equipo
+
+- **Armas:** Arcos y ballestas.
+- Sets y alas recomendados por etapa: {{< pendiente >}}
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Progresión
 
@@ -148,7 +178,10 @@ Habilidades más conocidas: Heal (cura), Greater Defense y Greater Damage (buffs
 
 ## Fuentes
 
+<<<<<<< HEAD
 - [Guía Mu Online · Fairy Elf](https://guiamuonline.com/personajes/fairy-elf)
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [Namu Wiki · Clases de MU Online](https://en.namu.wiki/w/%EB%AE%A4%20%EC%98%A8%EB%9D%BC%EC%9D%B8/%ED%81%B4%EB%9E%98%EC%8A%A4)
 - [ViciadosMU · Clases de MU Online](https://viciadosmu.com.br/en/sobre-mu/classes-de-mu-online)
 - [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)

@@ -2,7 +2,11 @@
 title: Tormenta Island
 description: Isla sellada durante siglos y liberada al romperse el sello de Lemuria. Monstruos espirituales elementales para nivel 1280 o más.
 weight: 25
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
+=======
+seasons: [s21, s20]
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [isla, storm, elemental, elite, elveland, lemuria]
@@ -32,6 +36,7 @@ Al entrar, al morir o al desconectarte apareces en la zona segura del mapa. Con 
 
 ## Monstruos
 
+<<<<<<< HEAD
 | Monstruo | Nivel | Vida | Daño | Defensa | Daño elemental | Defensa elemental |
 |---|---|---|---|---|---|---|
 | Storm Guard | 850 | 6.997.300 | 28.800 – 29.500 | 11.600 | 4.102 – 4.153 | 2.662 |
@@ -47,3 +52,11 @@ Al entrar, al morir o al desconectarte apareces en la zona segura del mapa. Con 
 
 - [Guía Mu Online · Tormenta Island](https://guiamuonline.com/mapas-mu-online/mapas-level-master/mapa-tormenta-island)
 - [Guía Mu Online · Monstruos de Tormenta Island](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/monstruos-tormento-island)
+=======
+Storm Guard, Storm Reaper y Storm Fiend, y sus versiones **Elite**. Estadísticas: {{< pendiente >}}
+
+## Fuentes
+
+- [Guía Mu Online · Tormenta Island (S19 EP1-2)](https://www.guiamuonline.com/season-19/tormenta-island-s19-ep1-2)
+- [Guía Mu Online · Tormenta Island](https://www.guiamuonline.com/mapa-tormenta-island)
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

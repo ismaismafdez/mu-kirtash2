@@ -2,7 +2,11 @@
 title: Cubera Mines
 description: Minas con zona general y zona abandonada, para nivel 850 o más. En su zona segura se puede usar el sistema Pandora.
 weight: 22
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
+=======
+seasons: [s21, s20]
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [minas, kubera, pandora, elemental, devias]
@@ -32,6 +36,7 @@ Dentro hay **5 portales elementales**: Fire, Water, Wind, Darkness y Earth.
 
 ## Monstruos
 
+<<<<<<< HEAD
 | Monstruo | Área | Nivel | Vida | Daño | Defensa | Tasa de defensa | Daño elemental máx. | Defensa elemental |
 |---|---|---|---|---|---|---|---|---|
 | Mine Digger | General | 380 | 1.415.000 | 5.471 – 5.835 | 4.097 | 1.875 | 2.227 | 1.650 |
@@ -46,3 +51,10 @@ Dentro hay **5 portales elementales**: Fire, Water, Wind, Darkness y Earth.
 
 - [Guía Mu Online · Mapa Cubera Mines](https://guiamuonline.com/mapas-mu-online/mapas-level-master/cubera-mines-mapa)
 - [Guía Mu Online · Monstruos de Cubera Mine](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/monstruos-kubera-mine)
+=======
+{{< pendiente >}}
+
+## Fuentes
+
+- [Guía Mu Online · Mapa Cubera Mines (S14 EP1)](https://www.guiamuonline.com/season14-updates/mapa-kubera-mine-s14-ep1)
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

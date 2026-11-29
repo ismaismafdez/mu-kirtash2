@@ -2,9 +2,15 @@
 title: Rage Fighter
 description: "Luchador de artes marciales que pega con los puños. Empieza como clase avanzada."
 weight: 7
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
+=======
+seasons: [s21, s20]
+status: demo
+updated: "2026-09"
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [rf, luchador, fist master, fist blazer, bloody fighter, puños, guantes, karutan]
 stats:
   - label: Tipo de combate
@@ -15,7 +21,11 @@ stats:
     value: "Pendiente"
   - label: Rol en grupo
     value: "Daño físico y buffs de grupo"
+<<<<<<< HEAD
 related: [rage-fighter-skills, quest-evolucion, tercera-quest, karutan]
+=======
+related: [quest-evolucion, tercera-quest, karutan]
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Introducción
@@ -24,12 +34,16 @@ El Rage Fighter domina unas artes marciales heredadas de los caballeros reales d
 
 Empieza en su clase avanzada, así que no hace la 1.ª quest de evolución.
 
+<<<<<<< HEAD
 Caballeros de la familia real de Karutan con un talento innato para luchar con los puños.
 
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Datos
 
 | Dato | Valor |
 |---|---|
+<<<<<<< HEAD
 | Creación | Tener un personaje de nivel 150 (en MU Global, con una carta de la tienda del juego, unos 4 USD) |
 | Ciudad inicial | Lorencia |
 | Puntos por nivel | 7 |
@@ -86,12 +100,21 @@ Desde la Season 9 EP2, al pasar ciertos valores de una estadística se gana un b
 | Season 12 EP2 | La velocidad de ataque máxima queda limitada a 441. |
 | Season 22 EP1 | Mejora de stats: cambian el área de efecto de Divine Beast y el *Melee Attack Power*. **Dark Side** recibe daño extra de las opciones del Master Skill Tree y cambia cómo aplica el daño; su debuff del Skill Enhance pasa a ser Bleeding o Freeze. Se reinician stats, Master Skill Tree y Skill Enhance. Cambian la velocidad de ataque máxima y el daño, consumo, alcance y número de golpes de algunas skills. Ver {{< relref "actualizacion-season-22" >}}. |
 
+=======
+| Creación | Pendiente |
+| Ciudad inicial | Lorencia |
+| Puntos por nivel | 7 por nivel |
+| Estadísticas iniciales | Fuerza 32, Agilidad 27, Vitalidad 25, Energía 20 |
+| Armas | Guantes y garras de combate. |
+
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Build
 
 La Fuerza sube el daño de sus golpes y la Vitalidad potencia algunas de sus habilidades además de la vida. La Agilidad aporta velocidad y defensa.
 
 {{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
 
+<<<<<<< HEAD
 ### Formas de jugarlo
 
 | Build | Cómo es |
@@ -104,10 +127,13 @@ La Fuerza sube el daño de sus golpes y la Vitalidad potencia algunas de sus hab
 
 - Rage Fighter, Dark Lord y Summoner
 
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Skills
 
 Habilidades más conocidas: Killing Blow, Beast Uppercut, Chain Drive y Dark Side, además de buffs de grupo como Increase Health e Increase Block.
 
+<<<<<<< HEAD
 {{< guia "rage-fighter-skills" >}}
 
 ## Equipo
@@ -125,6 +151,12 @@ Habilidades más conocidas: Killing Blow, Beast Uppercut, Chain Drive y Dark Sid
 | Cape of the Pact | Quinta clase | 1200 (5.ª quest) |
 
 {{< nota >}}La guía oficial de Webzen usa otros nombres para algunas de estas alas: 5.º nivel: **Cloak of Oath** (aquí, Cape of the Pact). Los de esta tabla vienen de Guía Mu Online. Lista completa en {{< relref "catalogo-alas-y-capas" >}}.{{< /nota >}}
+=======
+## Equipo
+
+- **Armas:** Guantes y garras de combate.
+- Sets y alas recomendados por etapa: {{< pendiente >}}
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Progresión
 
@@ -143,6 +175,7 @@ Empieza ya como clase avanzada, así que no hace la 1.ª quest de evolución ni 
 
 {{< consejo >}}No necesita la 2.ª quest para hacer la 3.ª quest de evolución.{{< /consejo >}}
 
+<<<<<<< HEAD
 ## Habilidades con requisitos
 
 | Habilidad | Nivel | Maná | AG | Elemento |
@@ -181,5 +214,9 @@ Empieza ya como clase avanzada, así que no hace la 1.ª quest de evolución ni 
 
 - [Webzen · Rage Fighter](https://muonline.webzen.com/en/gameinfo/guide/detail/16)
 - [Guía Mu Online · Rage Fighter](https://guiamuonline.com/personajes/rage-fighter)
+=======
+## Fuentes
+
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [Namu Wiki · Clases de MU Online](https://en.namu.wiki/w/%EB%AE%A4%20%EC%98%A8%EB%9D%BC%EC%9D%B8/%ED%81%B4%EB%9E%98%EC%8A%A4)
 - [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)

@@ -2,9 +2,15 @@
 title: 3.ª Quest de Evolución
 description: Tercera evolución de clase con Apostle Devin en Crywolf. Tres misiones entre nivel 380 y 400 que terminan en el Refuge of Balgass.
 weight: 4
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
+=======
+seasons: [s21, s20]
+status: demo
+updated: "2026-09"
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [tercera quest, 3ra quest, devin, apostle devin, crywolf, barracks of balgass, refuge, dark elf, master level]
 stats:
   - label: Nivel requerido
@@ -37,7 +43,11 @@ Consigue estos tres objetos y entrégaselos a Devin:
 | Objeto | Monstruo | Mapa |
 |---|---|---|
 | Flame of Death Beam Knight | Death Beam Knight | Tarkan 2 |
+<<<<<<< HEAD
 | Horn of Hell Maine | Hell Maine | Aida 2 |
+=======
+| Horn of Hell Maine | Hell Maine | Aida |
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 | Feather of Phoenix of Darkness | Phoenix of Darkness | Icarus |
 
 ### Misión 2: Barracks of Balgass (nivel 400, 7.000.000 de zen)
@@ -48,6 +58,7 @@ Consigue estos tres objetos y entrégaselos a Devin:
 
 {{< nota >}}Según la versión, piden 10 o 20 soldados de cada especie. Si pierdes la cuenta, habla con Devin para reiniciarla.{{< /nota >}}
 
+<<<<<<< HEAD
 Solo se entra en los cuarteles para hacer esta quest. Sus monstruos:
 
 | Monstruo | Nivel | Vida | Daño | Defensa | Tasa de defensa |
@@ -56,12 +67,15 @@ Solo se entra en los cuarteles para hacer esta quest. Sus monstruos:
 | Death Spirit | 118 | 85.000 | 580 – 680 | 490 | 390 |
 | Soram | 119 | 90.000 | 600 – 700 | 500 | 390 |
 
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ### Misión 3: Refuge of Balgass (nivel 400, 10.000.000 de zen)
 
 1. Dentro de los cuarteles, habla con el **Gatekeeper** (119, 168) para pasar al Refuge of Balgass.
 2. Derrota a la **Dark Elf**.
 3. Vuelve con Devin para completar la evolución.
 
+<<<<<<< HEAD
 | Jefe | Nivel | Vida | Daño | Defensa | Tasa de defensa | Reaparición |
 |---|---|---|---|---|---|---|
 | Dark Elf | 128 | 1.500.000 | 800 – 900 | 900 | 400 | Cada 3 horas |
@@ -85,6 +99,11 @@ Solo se entra en los cuarteles para hacer esta quest. Sus monstruos:
 | Rage Fighter | — | Fist Master |
 
 Cada tercera clase puede usar los objetos y habilidades de sus clases anteriores.
+=======
+| Jefe | Nivel | Vida | Daño | Defensa | Reaparición |
+|---|---|---|---|---|---|
+| Dark Elf | 128 | 1.500.000 | 800 – 900 | 900 | Cada 3 horas |
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Recompensas
 
@@ -100,8 +119,12 @@ Cada tercera clase puede usar los objetos y habilidades de sus clases anteriores
 
 ## Fuentes
 
+<<<<<<< HEAD
 - [Guía Mu Online · 3ra Quest de Evolución](https://guiamuonline.com/quest-mu-online/3er-quest)
 - [Guía Mu Online · Monstruos de Barracks of Balgass](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/barracks-of-balgass)
+=======
+- [Guía Mu Online · 3er Quest de Evolución](https://www.guiamuonline.com/3er-quest)
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online Fanz · 3rd Class Upgrade](https://muonlinefanz.com/guide/quests/3rd-class-upgrade/)
 - [Guías MuWisp · 3ra Quest](https://guias.muwisp.com/3ra-quest-evolucion/)
 - [Almacén Gamer TV · Tercera evolución](https://almacengamertv.com/tercera-evolucion/)

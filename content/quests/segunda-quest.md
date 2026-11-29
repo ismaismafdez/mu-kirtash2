@@ -2,9 +2,15 @@
 title: 2.ª Quest de Evolución (Marlon)
 description: Quest de Marlon a nivel 220. Da puntos retroactivos, 6 puntos por nivel y nuevas habilidades. El Blade Knight hace una parte extra para el Combo.
 weight: 3
+<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
+=======
+seasons: [s21, s20]
+status: demo
+updated: "2026-09"
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [segunda quest, 2da quest, marlon, hero status, ring of honor, dark stone, combo, blade knight]
 stats:
   - label: Nivel requerido
@@ -46,9 +52,14 @@ Marlon cambia de ciudad cada cierto tiempo. Búscalo en:
 ### Parte 1: Ring of Honor (todas las clases)
 
 1. Habla con Marlon y acepta la misión.
+<<<<<<< HEAD
 2. Paga **3.000.000 de zen**.
 3. Consigue un **Ring of Honor** cazando en los mapas de la tabla.
 4. Entrégaselo a Marlon.
+=======
+2. Consigue un **Ring of Honor**. Cae de monstruos en Tarkan, Kanturu, Icarus, Aida, Swamp of Peace, Crywolf y Land of Trials.
+3. Entrégaselo a Marlon.
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 Esta parte se puede hacer en party.
 
@@ -58,6 +69,7 @@ Esta parte se puede hacer en party.
 2. Consigue una **Dark Stone** en los mismos mapas que el Ring of Honor.
 3. Entrégasela a Marlon para aprender el **Combo**.
 
+<<<<<<< HEAD
 Esta parte también se puede hacer en party.
 
 ### Dónde caen el Ring of Honor y la Dark Stone
@@ -78,6 +90,8 @@ Esta parte también se puede hacer en party.
 
 {{< nota >}}La tabla de la fuente está desordenada; la asignación de algunos monstruos a su mapa se ha reconstruido según el mapa donde viven.{{< /nota >}}
 
+=======
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Recompensas
 
 - **Puntos retroactivos:** 1 punto por cada nivel por encima de 220. Por ejemplo, si terminas la quest a nivel 250, recibes unos 30 puntos.
@@ -90,7 +104,11 @@ Esta parte también se puede hacer en party.
 
 ## Fuentes
 
+<<<<<<< HEAD
 - [Guía Mu Online · 2da Quest de Evolución](https://guiamuonline.com/quest-mu-online/2do-quest)
+=======
+- [Guía Mu Online · 2da Quest de Evolución](https://www.guiamuonline.com/2do-quest)
+>>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online Wiki (Fandom) · Guía de la 2da Quest](https://muonline.fandom.com/es/wiki/Gu%C3%ADa_de_la_2da_Quest)
 - [Almacén Gamer TV · Segunda evolución](https://almacengamertv.com/segunda-evolucion/)
 - [GuíaMU · Quest de Marlon](https://guiamu.com/quest-de-marlon/)
