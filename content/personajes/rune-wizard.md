@@ -2,15 +2,9 @@
 title: Rune Wizard
 description: "Maga semielfa que combina magia de Dark Wizard y runas propias. Muy resistente a los ataques elementales."
 weight: 9
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
-=======
-seasons: [s21, s20]
-status: demo
-updated: "2026-09"
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [rw, rune mage, runas, rune spell master, grand rune master, majestic rune wizard, infinity rune wizard, energia, semielfa]
 stats:
   - label: Tipo de combate
@@ -21,28 +15,20 @@ stats:
     value: "Difícil"
   - label: Rol en grupo
     value: "Daño mágico"
-<<<<<<< HEAD
 related: [rune-wizard-skills, quest-evolucion, primera-quest, dark-wizard]
-=======
-related: [quest-evolucion, primera-quest, dark-wizard]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Introducción
 
 La Rune Wizard es una semielfa, hija de un Dark Wizard de la alianza de Arka y de la hada que creó el altar del lobo. De su padre hereda la magia y de su madre, un poder mágico aún mayor y buffs ofensivos. Tiene poca resistencia física, pero sus runas la protegen muy bien de los ataques elementales.
 
-<<<<<<< HEAD
 Semielfa nacida de un noble de Arka y una elfa del Altar del Lobo. Por los prejuicios del imperio hacia los hijos de las hadas, su familia se mudó a Iria, una aldea de semielfos. Cuando ya era adulta, las tropas de Lemuria atacaron Iria y sus padres murieron defendiéndola. Ahora viaja a Noria en busca de venganza.
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Datos
 
 | Dato | Valor |
 |---|---|
 | Creación | Pendiente |
-<<<<<<< HEAD
 | Ciudad inicial | Noria |
 | Puntos por nivel | 5 (6 tras la 2.ª quest) |
 | Estadísticas iniciales | Fuerza 13, Agilidad 18, Vitalidad 14, Energía 40 |
@@ -89,32 +75,21 @@ Desde la Season 9 EP2, al pasar ciertos valores de una estadística se gana un b
 | Daño elemental | Daño del Pentagram + Energía ÷ 9 (mín.) o ÷ 6 (máx.) |
 | Defensa elemental | Defensa del Pentagram + Agilidad ÷ 3 |
 
-=======
-| Ciudad inicial | Pendiente |
-| Puntos por nivel | 5 por nivel (6 tras la 2.ª quest) |
-| Estadísticas iniciales | Fuerza 13, Agilidad 18, Vitalidad 14, Energía 40 |
-| Armas | Mazas rúnicas (rune maces). |
-
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Build
 
 Build de Energía: como referencia, un reparto aproximado de 50 % Energía, 30 % Agilidad, 10 % Fuerza y 10 % Vitalidad sube el daño mágico y la velocidad de ataque.
 
 {{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
 
-<<<<<<< HEAD
 ### Party recomendada
 
 - Rune Wizard, Magic Gladiator y Dark Knight
 - Rune Wizard, Gun Crusher y Grow Lancer
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Skills
 
 Habilidades más conocidas: Magic Arrow, Plasma Ball, Burst, Earth Prison, Ice Storm, Poison Storm y Haste (velocidad), además de algunas magias del Dark Wizard.
 
-<<<<<<< HEAD
 {{< guia "rune-wizard-skills" >}}
 
 ## Equipo
@@ -133,12 +108,6 @@ Habilidades más conocidas: Magic Arrow, Plasma Ball, Burst, Earth Prison, Ice S
 | Wings of Destiny | Quinta clase | 1200 (5.ª quest) |
 
 {{< nota >}}La guía oficial de Webzen usa otros nombres para algunas de estas alas: 4.º nivel: **Wings of Destiny** (aquí, Wings of Fate); 5.º nivel: **Wings of Inevitability** (aquí, Wings of Destiny, que en la guía oficial es el nombre del 4.º nivel). Los de esta tabla vienen de Guía Mu Online. Lista completa en {{< relref "catalogo-alas-y-capas" >}}.{{< /nota >}}
-=======
-## Equipo
-
-- **Armas:** Mazas rúnicas (rune maces).
-- Sets y alas recomendados por etapa: {{< pendiente >}}
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Progresión
 
@@ -156,7 +125,6 @@ Habilidades más conocidas: Magic Arrow, Plasma Ball, Burst, Earth Prison, Ice S
 
 {{< consejo >}}Su objeto para la 1.ª quest de evolución es el Soul of Wizard, igual que el del Dark Wizard.{{< /consejo >}}
 
-<<<<<<< HEAD
 ## Cambios de clase
 
 | Cambio | Nivel |
@@ -202,15 +170,8 @@ Habilidades más conocidas: Magic Arrow, Plasma Ball, Burst, Earth Prison, Ice S
 
 - [Webzen · Rune Mage cuarta clase y árbol de habilidades](https://muonline.webzen.com/en/gameinfo/guide/detail/95)
 - [Guía Mu Online · Rune Wizard](https://guiamuonline.com/personajes/rune-wizard)
-=======
-## Fuentes
-
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [Mu Online Guide · Rune Wizard](https://guidemuonline.com/characters/rune-wizard)
 - [MU Online Fanz · Rune Mage](https://www.muonlinefanz.com/guide/characters/rm/)
 - [MU Online AI · Rune Wizard](https://www.muonline.ai/guide/en/runewizard)
 - [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)
-<<<<<<< HEAD
 - [Webzen · Rune Mage](https://muonline.webzen.com/en/gameinfo/guide/detail/18)
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

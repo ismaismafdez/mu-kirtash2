@@ -2,15 +2,9 @@
 title: Illusion Temple
 description: Batalla PvP por equipos entre MU Alliance y Phantom Brotherhood por el Sacred Artifact. Una vez al día, se entra con Mirage en Event Square.
 weight: 5
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
-=======
-seasons: [s21, s20]
-status: demo
-updated: "2026-09"
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [it, illusion, pvp, equipos, sacred artifact, mirage, event square, mastery box, estatuas]
 stats:
   - label: Tipo de evento
@@ -39,7 +33,6 @@ Gana el equipo que controle más estatuas de piedra al terminar la partida.
 
 Hay cinco templos según tu nivel:
 
-<<<<<<< HEAD
 | Templo | Season 21 en adelante | S15 EP1 a S20 | S12 EP2 a S14 EP2 | S10 a S12 EP1 |
 |---|---|---|---|---|
 | Illusion Temple 1 | 180 – 399 | 180 – 399 | 180 – 299 | 180 – 269 |
@@ -50,15 +43,6 @@ Hay cinco templos según tu nivel:
 
 {{< nota >}}La Season 21 cambió los tramos de nivel de todos los mapas de evento y ajustó los monstruos a esos niveles. Ver {{< relref "temporada-21-1" >}}.{{< /nota >}}
 
-=======
-| Templo | Nivel (S15 EP1 en adelante) | Nivel (S12 EP2 a S15) |
-|---|---|---|
-| Illusion Temple 1 | 180 – 399 | 180 – 299 |
-| Illusion Temple 2 | 400 – 599 | 300 – 399 |
-| Illusion Temple 3 | 600 – 799 | 400 – 599 |
-| Illusion Temple 4 | 800 – 999 | 600 – 769 |
-| Illusion Temple 5 | 1.000 o más | 770 o más |
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 {{< nota >}}En versiones antiguas (Season 4) se entraba con un **Scroll of Blood**, que se crea combinando Illusion Sorcerer Covenant, Old Scroll y una Jewel of Chaos en el Chaos Goblin. La entrada estaba en Elveland (54, 242) y el evento abría 8 veces al día, con 4 a 10 jugadores.{{< /nota >}}
 
@@ -109,7 +93,6 @@ El minimapa muestra el mapa entero, la posición de tu party y el estado de cada
 
 {{< consejo >}}Una elfa de energía con más de 1.500 puntos recibe contribución según los puntos de su party, así que es muy útil llevar una de apoyo.{{< /consejo >}}
 
-<<<<<<< HEAD
 ## Versiones anteriores
 
 ### Versión de la guía oficial de Webzen
@@ -200,22 +183,15 @@ Sacar el Sacred Artifact tardaba 10 segundos, cogerlo otros 10 y ocupar una esta
 | Opciones | Luck, 5 % de recuperar toda la vida, 5 % de devolver el ataque, 5 % de ignorar la defensa y 4 % de recuperación de vida |
 | Restricciones | No se puede comerciar, poner en tienda ni guardar en el baúl. Solo se vende al NPC cuando caducan sus 28 días. No admite joyas ni Chaos Machine |
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Consejos
 
 {{< consejo >}}Guarda Kill Points para Spell of Pursuit: cuando el rival coge el artefacto, llegar hasta él a tiempo decide la partida.{{< /consejo >}}
 
 ## Fuentes
 
-<<<<<<< HEAD
 - [Webzen · Illusion Temple](https://muonline.webzen.com/en/gameinfo/guide/detail/129)
 - [Guía Mu Online · Illusion Temple (S15 EP1)](https://guiamuonline.com/quest-mu-online/illusion-temple/illusion-temple-s15-ep3)
 - [Guía Mu Online · Illusion Temple (S10 a S14)](https://guiamuonline.com/quest-mu-online/illusion-temple/illusion-temple-season-10)
 - [Guía Mu Online · Illusion Temple (Season 4)](https://www.guiamuonline.com/quest-mu-online/illusion-temple/illusion-temple-season-4)
 - [Guía Mu Online · Illusion Temple (Season 8 EP3)](https://www.guiamuonline.com/quest-mu-online/illusion-temple/illusion-temple-season-8)
 - [Guía Mu Online · Illusion Temple Championship](https://www.guiamuonline.com/quest-mu-online/illusion-temple/illusion-temple-the-fittest-season-8)
-=======
-- [Guía Mu Online · Illusion Temple (S15 EP1)](https://www.guiamuonline.com/illusion-temple/illusion-temple-season-15-ep3)
-- [Guía Mu Online · Illusion Temple (Season 4)](https://www.guiamuonline.com/quest-mu-online/illusion-temple/illusion-temple-season-4)
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

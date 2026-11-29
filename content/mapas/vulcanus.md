@@ -2,11 +2,7 @@
 title: Vulcanus
 description: Mapa volcánico con dos áreas, una de caza y otra de duelos PvP. Desde aquí se entra a Ignis Volcano.
 weight: 16
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
-=======
-seasons: [s21, s20]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [volcan, pvp, duelo, lava, ignis]
@@ -28,7 +24,6 @@ Vulcanus es un mapa volcánico con dos áreas: una de **caza** y otra dedicada a
 
 ## Monstruos
 
-<<<<<<< HEAD
 | Monstruo | Nivel | Vida | Daño | Defensa | Tasa de defensa |
 |---|---|---|---|---|---|
 | Zombie Fighter | 90 | 20.000 | 300 – 345 | 200 | 170 |
@@ -67,12 +62,3 @@ Algunos monstruos tienen además una versión **Hero**, con el mismo aspecto per
 
 - [Guía Mu Online · Mapa Vulcanus](https://guiamuonline.com/mapas-mu-online/mapas-level-master/vulcanus)
 - [Guía Mu Online · Monstruos de Vulcanus](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/vulcanus)
-=======
-Zombie Fighter, Resurgent Gladiator, Ash Butcher, Blood Assassin, Cruel Blood Assassin, Burning Lava Giant y Outrageous Lava Giant.
-
-Estadísticas: {{< pendiente >}}
-
-## Fuentes
-
-- [Guía Mu Online · Mapa Vulcanus](https://www.guiamuonline.com/vulcanus-mapa)
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

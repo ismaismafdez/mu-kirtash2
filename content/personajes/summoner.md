@@ -2,15 +2,9 @@
 title: Summoner
 description: "Hechicera de maldiciones e invocaciones que empieza en Elveland. Evoluciona hasta Endless Summoner."
 weight: 6
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
-=======
-seasons: [s21, s20]
-status: demo
-updated: "2026-09"
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [su, invocadora, bloody summoner, dimension master, dimension summoner, endless summoner, maldiciones, libros, elveland]
 stats:
   - label: Tipo de combate
@@ -21,27 +15,19 @@ stats:
     value: "Pendiente"
   - label: Rol en grupo
     value: "Daño mágico y debuffs"
-<<<<<<< HEAD
 related: [summoner-skills, quest-evolucion, primera-quest, elveland]
-=======
-related: [quest-evolucion, primera-quest, elveland]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Introducción
 
 La Summoner viene de Elveland, un pueblo que vivió apartado de los humanos hasta la resurrección de Kundun. Combina hechizos de daño con **maldiciones** que debilitan a los enemigos y la dejan fuerte en PvP.
 
-<<<<<<< HEAD
 Viene de un antiguo linaje noble con talento natural para la magia. Convoca criaturas de otra dimensión, duerme a sus rivales y les drena la vida. Es una clase solitaria, con magias y buffs que no comparte con nadie. Nace en Elveland.
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Datos
 
 | Dato | Valor |
 |---|---|
-<<<<<<< HEAD
 | Creación | Summoner Card (se compra en la tienda del juego, unos 5 USD en MU Global) |
 | Ciudad inicial | Elveland |
 | Puntos por nivel | 5 (6 tras la 2.ª quest) |
@@ -103,21 +89,12 @@ Desde la Season 9 EP2, al pasar ciertos valores de una estadística se gana un b
 |---|---|
 | Season 12 EP2 | La velocidad de ataque máxima queda limitada a 188. |
 
-=======
-| Creación | Libre |
-| Ciudad inicial | Elveland |
-| Puntos por nivel | 5 por nivel (6 tras la 2.ª quest) |
-| Estadísticas iniciales | Fuerza 21, Agilidad 21, Vitalidad 18, Energía 23 |
-| Armas | Varitas (sticks) y libros de invocación. |
-
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Build
 
 La Energía es su estadística principal y se reparte entre el daño mágico y el daño de maldición. La Agilidad y la Vitalidad le dan supervivencia.
 
 {{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
 
-<<<<<<< HEAD
 ### Formas de jugarlo
 
 | Build | Cómo es |
@@ -130,13 +107,10 @@ La Energía es su estadística principal y se reparte entre el daño mágico y e
 - Summoner, Rage Fighter y Dark Lord
 - Summoner, Dark Knight y Slayer
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Skills
 
 Habilidades más conocidas: Drain Life, Chain Lightning, Sleep y maldiciones como Weakness o Innovation, que bajan el daño o la defensa del objetivo.
 
-<<<<<<< HEAD
 - Tiene dos tipos de skills: las que aprende leyendo pergaminos y las de sus libros, que invocan criaturas de otra dimensión.
 - El daño de todas sus skills sube con la Energía.
 
@@ -158,12 +132,6 @@ Habilidades más conocidas: Drain Life, Chain Lightning, Sleep y maldiciones com
 | Wings of Boundary | Quinta clase | 1200 (5.ª quest) |
 
 {{< nota >}}La guía oficial de Webzen usa otros nombres para algunas de estas alas: 5.º nivel: **Wings of Barrier** (aquí, Wings of Boundary; la propia guía de Webzen usa los dos nombres). Los de esta tabla vienen de Guía Mu Online. Lista completa en {{< relref "catalogo-alas-y-capas" >}}.{{< /nota >}}
-=======
-## Equipo
-
-- **Armas:** Varitas (sticks) y libros de invocación.
-- Sets y alas recomendados por etapa: {{< pendiente >}}
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Progresión
 
@@ -181,7 +149,6 @@ Habilidades más conocidas: Drain Life, Chain Lightning, Sleep y maldiciones com
 
 {{< consejo >}}Su objeto para la 1.ª quest de evolución es el Abyssal Eye.{{< /consejo >}}
 
-<<<<<<< HEAD
 ## Renovación de la Temporada 14
 
 - **Death Scythe:** requiere 10 puntos en la maestría de Pollution. Atributo de pentagrama Oscuridad, aplica Maldición, área de 6 casillas con máximo 6 objetivos.
@@ -221,8 +188,4 @@ Los libros malditos Excellent y las armaduras de maestría cambiaron su opción 
 
 - [Webzen · Summoner (renovación de la Temporada 14)](https://muonline.webzen.com/en/gameinfo/guide/detail/91)
 - [Guía Mu Online · Summoner](https://guiamuonline.com/personajes/summoner)
-=======
-## Fuentes
-
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)

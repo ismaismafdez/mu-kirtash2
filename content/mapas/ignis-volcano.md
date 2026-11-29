@@ -2,11 +2,7 @@
 title: Ignis Volcano
 description: Volcán sobre Vulcanus, antiguo nido del dragón Ignis. Monstruos elementales de magma para nivel 1220 o más.
 weight: 24
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
-=======
-seasons: [s21, s20]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [volcano ignis, volcan, magma, elemental, elite, vulcanus]
@@ -36,7 +32,6 @@ Con el **Helper Plus** puedes ir directamente a los spots de caza del elemento q
 
 ## Monstruos
 
-<<<<<<< HEAD
 | Monstruo | Nivel | Vida | Daño | Defensa | Daño elemental | Defensa elemental |
 |---|---|---|---|---|---|---|
 | Magma Gladiator | 640 | 4.451.000 | 22.000 – 23.250 | 9.050 | 4.030 – 4.100 | 2.195 |
@@ -52,11 +47,3 @@ El Magma Shaman aparece en algunas guías como Magma Sorcerer.
 
 - [Guía Mu Online · Mapa Ignis Volcano](https://guiamuonline.com/mapas-mu-online/mapas-level-master/ignis-volcano-map)
 - [Guía Mu Online · Monstruos de Ignis Volcano](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/volcano-ignis-monstruos)
-=======
-Magma Gladiator, Magma Hook y Magma Sorcerer, y sus versiones **Elite**. Estadísticas: {{< pendiente >}}
-
-## Fuentes
-
-- [Guía Mu Online · Mapa Volcano Ignis (S18 EP1-2)](https://www.guiamuonline.com/season-18/mapa-volcano-ignis-s18-ep1-2)
-- [Guía Mu Online · Ignis Volcano](https://www.guiamuonline.com/ignis-volcano-map)
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

@@ -2,25 +2,15 @@
 title: Crusader
 description: "Paladín de primera línea añadido en la Season 21. Evoluciona hasta Templar Commander."
 weight: 16
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
-=======
-seasons: [s21, s20]
-status: demo
-updated: "2026-09"
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [cruzado, crusader, paladin, impact crusader, master paladin, sacred paladin, templar commander, season 21]
 stats:
   - label: Tipo de combate
     value: "Cuerpo a cuerpo"
   - label: Estadística principal
-<<<<<<< HEAD
     value: "Fuerza"
-=======
-    value: "Pendiente"
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
   - label: Dificultad
     value: "Pendiente"
   - label: Rol en grupo
@@ -32,16 +22,12 @@ related: [crusader-skills, quest-evolucion]
 
 El Crusader es la clase nueva de la **Season 21**: un paladín pensado para luchar en primera línea. Su última evolución, **Templar Commander**, está orientada al contenido de Aquilas Temple, al equipo Imperial y al Castle Siege.
 
-<<<<<<< HEAD
 Una orden de caballeros sagrados consagrada a Lugard, el dios de la luz. Su comandante, Alan, estaba perdiendo la batalla contra las fuerzas de Kundun cuando rezó a Lugard: su luz restauró a sus caballeros y cambió el curso de la guerra.
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Datos
 
 | Dato | Valor |
 |---|---|
-<<<<<<< HEAD
 | Creación | Por defecto (sin requisitos) |
 | Ciudad inicial | Elveland |
 | Puntos por nivel | 5 (6 tras la 2.ª quest) |
@@ -190,30 +176,6 @@ Stats requeridos: el Trust de socket 380 pide Fuerza 449–491 y Agilidad 214–
 - **Holyangel:** Skillpower +35, Fuerza +90, Double DMG Rate +18 %, ataque +100, daño crítico +40, daño excellent +70, Ignore Enemy's Defense +9 %, todos los stats +20, defensa base +40, Crit. y Excellent DMG Rate +20 %.
 - **Soul:** Skillpower +40, Fuerza +100, Double DMG Rate +18 %, daño, crítico y excellent Mastery, Ignore Enemy's Defense +9 %, todos los stats +25, defensa base Mastery, Crit. y Excellent DMG Rate +20 % y Triple DMG Rate +2 %.
 - **De Blue Eye a Temple Guard:** bonus Mastery (Skill DMG, Fuerza, daño, crítico, excellent, todos los stats, defensa base y vida máxima), Double DMG Rate +18 %, Ignore Enemy's Defense +9 %, Crit. y Excellent DMG Rate +20 % y Triple DMG Rate que sube con el set: +4 % (Blue Eye), +6 % (Silver Heart), +8 % (Manticore), +10 % (Brilliant), +12 % (Apocalypse), +14 % (Lightning) y +16 % (Temple Guard). Desde Silver Heart suman reducción de daño Mastery y desde Apocalypse, Strengthening Skill DMG Mastery.
-=======
-| Creación | Pendiente |
-| Ciudad inicial | Pendiente |
-| Puntos por nivel | Pendiente |
-| Estadísticas iniciales | Pendiente |
-| Armas | Pendiente |
-
-## Build
-
-{{< pendiente >}}
-
-{{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
-
-## Skills
-
-Lista de habilidades: {{< pendiente >}}
-
-{{< guia "crusader-skills" >}}
-
-## Equipo
-
-- **Armas:** Pendiente
-- Sets y alas recomendados por etapa: {{< pendiente >}}
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Progresión
 
@@ -233,12 +195,9 @@ Lista de habilidades: {{< pendiente >}}
 
 ## Fuentes
 
-<<<<<<< HEAD
 - [Mu Guides · Nuevo personaje Crusader](https://muguides.pages.dev/recentnews/season21/introducing-the-new-crusader-character)
 - [MU Online (Webzen) · Crusader New Items #1](https://muonline.webzen.com/en/gameinfo/guide/detail/424) · [#2](https://muonline.webzen.com/en/gameinfo/guide/detail/429)
 - [Guía Mu Online · Crusader](https://guiamuonline.com/personajes/crusader)
 - [Webzen · Crusader](https://muonline.webzen.com/en/gameinfo/guide/detail/418)
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online AI · Resumen de la Season 21](https://www.muonline.ai/guide/en/muonline-overview.html)
 - [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)

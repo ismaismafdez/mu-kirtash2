@@ -2,11 +2,7 @@
 title: Acheron
 description: Isla de monstruos elementales dividida en cinco zonas. Es donde se consiguen los primeros Pentagram y el Mithril para los Errtel.
 weight: 18
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
-=======
-seasons: [s21, s20]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [elemental, pentagram, errtel, mithril, alkmaar, ubaid, debenter, uruk, nars]
@@ -15,20 +11,12 @@ stats:
     value: Nivel 200
   - label: Tipo de zona
     value: Zona elemental (5 zonas)
-<<<<<<< HEAD
 related: [pentagram, ferea, lord-silvester, core-magriffy]
-=======
-related: [pentagram, ferea]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Resumen
 
-<<<<<<< HEAD
 Acheron llegó con el parche eX700 junto al sistema de **atributos elementales**. Es una isla con cinco zonas de dificultad creciente, habitada por monstruos elementales, y el lugar donde se consiguen los primeros **Pentagram** (daño y defensa elemental) y el **Mithril**, necesario para crear Errtel.
-=======
-Acheron llegó con el parche eX700 junto al sistema de **atributos elementales**. Es una isla con cinco zonas de dificultad creciente, y el lugar donde se consiguen los primeros **Pentagram** (daño y defensa elemental) y el **Mithril**, necesario para crear Errtel.
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Acceso
 
@@ -36,7 +24,6 @@ Acheron llegó con el parche eX700 junto al sistema de **atributos elementales**
 
 ## Zonas
 
-<<<<<<< HEAD
 | Zona | Añadida en | Para quién |
 |---|---|---|
 | Alkmaar | eX700 | Personajes sin Master Level |
@@ -179,21 +166,3 @@ Suelta hasta **4 objetos**, entre ellos Pentagram y tres posibles **Muun** (mont
 - [Guía Mu Online · Monstruos de Acheron](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/akeron)
 - [Guía Mu Online · Lord Silvester](https://guiamuonline.com/eventos-mu-online/evento-boss/lord-silvester)
 - [Guía Mu Online · Core Magriffy](https://guiamuonline.com/eventos-mu-online/evento-boss/core-magriffy)
-=======
-| Zona | Añadida en | Monstruos |
-|---|---|---|
-| Alkmaar | eX700 | Devilfairy, Elemental Beast, Elemental Knight, Undine, Salamander, Sylphid, Gnome, Hellraiser |
-| Ubaid | eX700 | Versiones Ubaid de los anteriores y los mismos elementales |
-| Debenter | Pendiente | Pendiente |
-| Uruk Mountain | Season 9 EP2 | Uruk Devil Fairy, Uruk Elemental Beast, Uruk Elemental Knight y el jefe Lord Silvester |
-| Nars | Season 10 EP1 | Nars Devil Fairy, Nars Elemental Beast, Nars Elemental Knight y Core Magriffy |
-
-Alkmaar está pensada para personajes sin Master Level; el resto, para Master Level.
-
-## Fuentes
-
-- [Guía Mu Online · Mapa Acheron](https://www.guiamuonline.com/acheron-mapa)
-- [Guía Mu Online · Acheron (Alkmaar)](https://www.guiamuonline.com/mapas-mu-online/mapas-level-master/acheron/alkmaar-map)
-- [Guía Mu Online · Acheron (Uruk Mountain)](https://mail.guiamuonline.com/mapas-mu-online/mapas-level-master/acheron/uruk-maps)
-- [Guía Mu Online · Acheron (Nars)](https://mail.guiamuonline.com/mapas-mu-online/mapas-level-master/acheron/nars-maps)
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

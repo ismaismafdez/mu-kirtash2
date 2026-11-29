@@ -2,11 +2,7 @@
 title: Ferea
 description: Mapa para Master Level añadido en la Season 11, habitado por el ejército de Ferea.
 weight: 19
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
-=======
-seasons: [s21, s20]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [master level, ferea, lord of ferea]
@@ -15,11 +11,7 @@ stats:
     value: Nivel 400
   - label: Tipo de zona
     value: Zona de caza Master Level
-<<<<<<< HEAD
 related: [acheron, nixies-lake, lord-of-ferea]
-=======
-related: [acheron, nixies-lake]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Resumen
@@ -29,7 +21,6 @@ Ferea se añadió en la Season 11 EP1 como zona de caza para personajes **Master
 ## Acceso
 
 - A partir del **nivel 400**.
-<<<<<<< HEAD
 - Con el teletransporte (tecla **M**) eligiendo Ferea, o desde la zona segura de Tarkan (176, 38).
 
 Dentro hay dos portales para moverse rápido:
@@ -84,15 +75,3 @@ Al morir suelta hasta **3 objetos**.
 - [Guía Mu Online · Ferea](https://guiamuonline.com/mapas-mu-online/mapas-level-master/ferea-maps)
 - [Guía Mu Online · Monstruos de Ferea](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/ferea)
 - [Guía Mu Online · Lord of Ferea](https://guiamuonline.com/eventos-mu-online/evento-boss/boss-lord-of-ferea)
-=======
-
-## Monstruos
-
-Ferea Knight, Ferea Archer, Ferea Fighter, Ferea General y **Lord of Ferea**.
-
-Estadísticas: {{< pendiente >}}
-
-## Fuentes
-
-- [Guía Mu Online · Ferea](https://www.guiamuonline.com/mapas-mu-online/mapas-level-master/ferea-maps)
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

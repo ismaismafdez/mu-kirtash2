@@ -1,6 +1,5 @@
 ---
 title: Alchemist
-<<<<<<< HEAD
 description: "Alquimista de Elveland que lucha con magia. Evoluciona hasta Creator."
 weight: 15
 seasons: [s22, s21, s20]
@@ -17,42 +16,20 @@ stats:
   - label: Rol en grupo
     value: "Daño mágico"
 related: [alchemist-skills, quest-evolucion]
-=======
-description: "Clase alquimista que evoluciona hasta Creator. Datos de estadísticas y equipo pendientes."
-weight: 15
-seasons: [s21, s20]
-status: demo
-updated: "2026-09"
-tags: [alquimista, alchemist, alchemic magician, alchemic master, alchemic force, creator]
-stats:
-  - label: Tipo de combate
-    value: "Pendiente"
-  - label: Estadística principal
-    value: "Pendiente"
-  - label: Dificultad
-    value: "Pendiente"
-  - label: Rol en grupo
-    value: "Pendiente"
-related: [quest-evolucion]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Introducción
 
 El Alchemist es una de las clases más recientes de MU Online. Evoluciona a través de las quests de clase hasta su quinta forma, **Creator**.
 
-<<<<<<< HEAD
 Según Webzen, es una clase mágica con mucha defensa y poder mágico, que refuerza sus skills con la Energía. Tiene un skill de apoyo al party que hace aparecer un monstruo más en la zona de caza, para que el party cace más rápido.
 
 Leah, una niña de Elveland con un enorme talento para la alquimia: a los 8 años empezó a brillar al practicarla y a los 9 ya convertía materiales en oro. Su aldea guardó el secreto, pero cuando se supo, Kundun invadió Elveland y mató a sus padres. Escapó con ayuda de los aldeanos y, a los 16, partió para derrotar a Kundun. Solo usa la alquimia para luchar.
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Datos
 
 | Dato | Valor |
 |---|---|
-<<<<<<< HEAD
 | Creación | Por defecto (sin requisitos) |
 | Ciudad inicial | Elveland |
 | Puntos por nivel | 5 (6 tras la 2.ª quest) |
@@ -124,28 +101,6 @@ Lista completa de habilidades en su guía de skills.
 | Wings of Hyean | Creator | 1200 (5.ª quest) |
 
 {{< nota >}}La guía de alas de Webzen llama **Wings of Protection** a las alas de 3.er nivel del Alchemist, no Wings of the Lake. Sus alas de 5.º nivel son, según Webzen, las **Wings of Wisdom**; las Wings of Hyean aparecen en la Season 20 con un Wing Core propio y pueden ser otra variante.{{< /nota >}}
-=======
-| Creación | Pendiente |
-| Ciudad inicial | Pendiente |
-| Puntos por nivel | Pendiente |
-| Estadísticas iniciales | Pendiente |
-| Armas | Pendiente |
-
-## Build
-
-{{< pendiente >}}
-
-{{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
-
-## Skills
-
-Lista de habilidades: {{< pendiente >}}
-
-## Equipo
-
-- **Armas:** Pendiente
-- Sets y alas recomendados por etapa: {{< pendiente >}}
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Progresión
 
@@ -161,10 +116,7 @@ Lista de habilidades: {{< pendiente >}}
 
 ## Fuentes
 
-<<<<<<< HEAD
 - [Webzen · Alchemist](https://muonline.webzen.com/en/gameinfo/guide/detail/365)
 - [Guía Mu Online · Alchemist](https://guiamuonline.com/personajes/alquimist)
 - [Webzen · Alchemist](https://muonline.webzen.com/en/gameinfo/guide/detail/365)
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)

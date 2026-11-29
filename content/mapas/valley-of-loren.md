@@ -1,6 +1,5 @@
 ---
 title: Valley of Loren
-<<<<<<< HEAD
 description: Valle donde se libra el Castle Siege, con todo el evento explicado. Desde aquí se accede a Land of Trials y a Crywolf.
 weight: 26
 seasons: [s22, s21, s20]
@@ -10,17 +9,6 @@ tags: [castle siege, castillo, loren, land of trials, crywolf]
 stats:
   - label: Acceso
     value: Cualquier nivel
-=======
-description: Valle donde se libra el Castle Siege. Desde aquí se accede a Land of Trials y a Crywolf.
-weight: 26
-seasons: [s21, s20]
-status: demo
-updated: "2026-09"
-tags: [castle siege, castillo, loren, land of trials, crywolf]
-stats:
-  - label: Acceso
-    value: Pendiente
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
   - label: Tipo de zona
     value: Mapa de evento (Castle Siege)
 related: [land-of-trials, crywolf, loren-market]
@@ -28,11 +16,7 @@ related: [land-of-trials, crywolf, loren-market]
 
 ## Resumen
 
-<<<<<<< HEAD
 Valley of Loren es el valle donde se encuentra el castillo que disputan los gremios en el **Castle Siege**. No tiene monstruos. Además, conecta con dos mapas importantes:
-=======
-Valley of Loren es el valle donde se encuentra el castillo que disputan los gremios en el **Castle Siege**. Además, conecta con dos mapas importantes:
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 | Destino | Cómo llegar |
 |---|---|
@@ -41,7 +25,6 @@ Valley of Loren es el valle donde se encuentra el castillo que disputan los grem
 
 ## Acceso
 
-<<<<<<< HEAD
 Se puede entrar con **cualquier nivel**.
 
 {{< nota >}}Algunas fuentes antiguas indican nivel 100.{{< /nota >}}
@@ -183,14 +166,6 @@ Los mandos del gremio tienen habilidades extra que se pagan con **Kill Count** (
 - [Webzen · Castle Siege](https://muonline.webzen.com/en/gameinfo/guide/detail/118)
 - [Guía Mu Online · Valley of Loren](https://guiamuonline.com/mapas-mu-online/mapas-de-eventos-mu/valle-of-loren)
 - [Guía Mu Online · Castle Siege](https://guiamuonline.com/eventos-mu-online/castle-siege)
-=======
-Nivel mínimo en la Season actual: {{< pendiente >}}
-
-{{< nota >}}En versiones antiguas hacía falta nivel 100.{{< /nota >}}
-
-## Fuentes
-
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [Infinity MU Forum · Mapas de MU Online](https://forum.infinitymu.net/threads/mu-online-maps.16653/)
 - [Infinity MU Wiki · Land of Trials](https://wiki.infinitymu.net/index.php?title=Land_Of_Trials)
 - [Infinity MU Wiki · Crywolf Event](https://wiki.infinitymu.net/index.php?title=Crywolf_Event)

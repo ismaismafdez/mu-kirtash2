@@ -2,11 +2,7 @@
 title: Temple of Arnil
 description: Templo en ruinas con monstruos elementales para nivel 1100 o más. Se entra desde Elveland.
 weight: 23
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
-=======
-seasons: [s21, s20]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [templo, elemental, elite, elveland]
@@ -34,7 +30,6 @@ Si te desconectas o mueres, vuelves a la zona segura del propio mapa.
 
 ## Monstruos
 
-<<<<<<< HEAD
 | Monstruo | Nivel | Vida | Daño | Defensa | Daño elemental | Defensa elemental |
 |---|---|---|---|---|---|---|
 | Temple Ogre | 520 | 2.885.000 | 16.400 – 16.850 | 6.995 | 3.240 – 3.320 | 1.980 |
@@ -50,11 +45,3 @@ Las versiones Elite solo aparecen en la zona Elite del mapa.
 
 - [Guía Mu Online · Mapa Temple of Arnil](https://guiamuonline.com/mapas-mu-online/mapas-level-master/temple-of-arnil-map)
 - [Guía Mu Online · Monstruos de Temple of Arnil](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/temple-of-arnil)
-=======
-Temple Ogre, Temple Gremlin y Temple Gargoyle, y sus versiones **Elite** en la zona Elite del mapa. Estadísticas: {{< pendiente >}}
-
-## Fuentes
-
-- [Guía Mu Online · Mapa Temple of Arnil](https://www.guiamuonline.com/season16-updates/map-temple-of-arnil-mu)
-- [Guía Mu Online · Temple of Arnil](https://www.guiamuonline.com/mapas-mu-online/mapas-level-master/temple-of-arnil-map)
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

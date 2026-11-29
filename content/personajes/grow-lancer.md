@@ -2,15 +2,9 @@
 title: Grow Lancer
 description: "Lancera cuerpo a cuerpo con 7 puntos por nivel. Se desbloquea a nivel 220 y requiere compra."
 weight: 8
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
-=======
-seasons: [s21, s20]
-status: demo
-updated: "2026-09"
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [gl, lancera, mirage lancer, shining lancer, arcane lancer, lanza, fuerza, agilidad]
 stats:
   - label: Tipo de combate
@@ -21,27 +15,19 @@ stats:
     value: "Pendiente"
   - label: Rol en grupo
     value: "Daño físico"
-<<<<<<< HEAD
 related: [grow-lancer-skills, quest-evolucion, tercera-quest]
-=======
-related: [quest-evolucion, tercera-quest]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Introducción
 
 La Grow Lancer lucha con lanza y alterna entre dos modos de daño: uno ligado a la Fuerza y otro a la Agilidad. Empieza en su clase avanzada, así que no hace la 1.ª quest de evolución.
 
-<<<<<<< HEAD
 Caballero imperial de Arka especializado en el cuerpo a cuerpo. Usa escudo, mezcla artes marciales con magia y destaca en daño elemental.
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Datos
 
 | Dato | Valor |
 |---|---|
-<<<<<<< HEAD
 | Creación | Tener un personaje de nivel 200 |
 | Ciudad inicial | Lorencia |
 | Puntos por nivel | 7 |
@@ -96,21 +82,12 @@ Desde la Season 9 EP2, al pasar ciertos valores de una estadística se gana un b
 |---|---|
 | Season 12 EP2 | La velocidad de ataque máxima queda limitada a 273. |
 
-=======
-| Creación | Tener un personaje de nivel 220 y comprar la clase (WCoin) |
-| Ciudad inicial | Lorencia |
-| Puntos por nivel | 7 por nivel |
-| Estadísticas iniciales | Fuerza 30, Agilidad 30, Vitalidad 25, Energía 24 |
-| Armas | Lanzas. |
-
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Build
 
 La Fuerza enfoca la build al ataque y la Agilidad, a la defensa. Ambas estadísticas suben además su daño especial.
 
 {{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
 
-<<<<<<< HEAD
 ### Formas de jugarlo
 
 | Build | Cómo es |
@@ -123,13 +100,10 @@ La Fuerza enfoca la build al ataque y la Agilidad, a la defensa. Ambas estadíst
 - Grow Lancer, Rune Wizard y Gun Crusher
 - Grow Lancer, Dark Wizard y Fairy Elf
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Skills
 
 Habilidades más conocidas: Spin Step, Harsh Strike, Magic Pin, Shining Peak y Wrath, un buff de daño propio.
 
-<<<<<<< HEAD
 - Tiene dos tipos de ataque especial: **Attack Retaliation** (lo potencia la Fuerza) y **Attack Rage** (lo potencia la Agilidad). Cada skill pertenece a uno de los dos.
 
 {{< guia "grow-lancer-skills" >}}
@@ -147,12 +121,6 @@ Habilidades más conocidas: Spin Step, Harsh Strike, Magic Pin, Shining Peak y W
 | Cloak of Transcendence | Mirage Lancer | 400 |
 | Cloak of Isolation | Shining Lancer | 800 (4.ª quest) |
 | Cape of Training | Quinta clase | 1200 (5.ª quest) |
-=======
-## Equipo
-
-- **Armas:** Lanzas.
-- Sets y alas recomendados por etapa: {{< pendiente >}}
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Progresión
 
@@ -171,7 +139,6 @@ Empieza ya como clase avanzada, así que no hace la 1.ª quest de evolución ni 
 
 {{< consejo >}}No necesita la 2.ª quest para hacer la 3.ª quest de evolución.{{< /consejo >}}
 
-<<<<<<< HEAD
 ## Requisitos de habilidades
 
 | Habilidad | Requisito |
@@ -211,9 +178,5 @@ Armaduras (nivel de caída / nivel de caída Excellent): Robust (casco 10 / 35, 
 
 - [Webzen · Grow Lancer](https://muonline.webzen.com/en/gameinfo/guide/detail/17)
 - [Guía Mu Online · Grow Lancer](https://guiamuonline.com/personajes/grow-lancer)
-=======
-## Fuentes
-
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online Fanz · Grow Lancer](https://muonlinefanz.com/guide/characters/gl/)
 - [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)

@@ -2,15 +2,9 @@
 title: Magic Gladiator
 description: "Clase híbrida que combina espada y magia. Se desbloquea a nivel 220 y gana 7 puntos por nivel."
 weight: 4
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
-=======
-seasons: [s21, s20]
-status: demo
-updated: "2026-09"
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [mg, gladiador, duel master, magic knight, duple knight, hibrido, fuerza, energia]
 stats:
   - label: Tipo de combate
@@ -21,11 +15,7 @@ stats:
     value: "Media"
   - label: Rol en grupo
     value: "Daño físico o mágico"
-<<<<<<< HEAD
 related: [magic-gladiator-skills, quest-evolucion, tercera-quest, dark-knight, dark-wizard]
-=======
-related: [quest-evolucion, tercera-quest, dark-knight, dark-wizard]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Introducción
@@ -34,28 +24,20 @@ El Magic Gladiator mezcla las habilidades del Dark Knight y del Dark Wizard. Emp
 
 Otras ventajas: puede correr sin importar el nivel de las botas que lleve y puede entrar en los mapas con dos tercios del nivel que piden al resto de clases.
 
-<<<<<<< HEAD
 Combina las armas, la defensa y las skills del Dark Knight con los hechizos del Dark Wizard (salvo el Teleport). Puede usar sets de mago, de guerrero y sus propios sets, y gana 7 puntos por nivel.
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Datos
 
 | Dato | Valor |
 |---|---|
 | Creación | Tener un personaje de nivel 220 |
 | Ciudad inicial | Lorencia |
-<<<<<<< HEAD
 | Puntos por nivel | 7 |
-=======
-| Puntos por nivel | 7 por nivel |
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 | Estadísticas iniciales | Fuerza 26, Agilidad 26, Vitalidad 26, Energía 26 |
 | Armas | Espadas y bastones mágicos. Puede usar armas de Dark Knight y de Dark Wizard. |
 
 {{< nota >}}Algunas versiones antiguas indican 16 de Energía.{{< /nota >}}
 
-<<<<<<< HEAD
 ### Estadísticas iniciales
 
 | Dato | Valor |
@@ -108,15 +90,12 @@ Desde la Season 9 EP2, al pasar ciertos valores de una estadística se gana un b
 | Season 12 EP2 | La velocidad de ataque máxima queda limitada a 351. |
 | Season 22 EP1 | Mejora del tipo Knight con espada a una mano: nueva opción **Fighting Spirit Attack Power**, que se aplica con Crusher Charge y crece con los stats. Con la mejora de **Crusher Charge**, Chaos Blade e Ice Blood ganan 6 de alcance. Se reinician stats, Master Skill Tree y Skill Enhance. Cambian la velocidad de ataque máxima y el daño, consumo, alcance y número de golpes de algunas skills. Ver {{< relref "actualizacion-season-22" >}}. |
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Build
 
 Dos caminos: el **MG de Fuerza**, que pega con espada, o el **MG de Energía**, que lanza magia. Como referencia, una build de Fuerza pensada para PvP reparte aproximadamente un 45 % en Fuerza, un 35 % en Agilidad y un 10 % en Vitalidad y Energía.
 
 {{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
 
-<<<<<<< HEAD
 ### Formas de jugarlo
 
 | Build | Cómo es |
@@ -130,13 +109,10 @@ Dos caminos: el **MG de Fuerza**, que pega con espada, o el **MG de Energía**, 
 - Magic Gladiator, Dark Lord y Summoner
 - Magic Gladiator, Dark Knight y Rune Wizard
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Skills
 
 Habilidades más conocidas: Power Slash, Fire Slash, Flame Strike y Gigantic Storm, además de habilidades compartidas con el Dark Knight y el Dark Wizard.
 
-<<<<<<< HEAD
 {{< guia "magic-gladiator-skills" >}}
 
 ## Equipo
@@ -153,12 +129,6 @@ Habilidades más conocidas: Power Slash, Fire Slash, Flame Strike y Gigantic Sto
 | Wing of Ruin | Duel Master | Master Level |
 | Wings of Annihilation | Magic Knight | 800 (4.ª quest) |
 | Wings of Punishment | Quinta clase | 1200 (5.ª quest) |
-=======
-## Equipo
-
-- **Armas:** Espadas y bastones mágicos. Puede usar armas de Dark Knight y de Dark Wizard.
-- Sets y alas recomendados por etapa: {{< pendiente >}}
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Progresión
 
@@ -179,10 +149,7 @@ Empieza ya como clase avanzada, así que no hace la 1.ª quest de evolución ni 
 
 ## Fuentes
 
-<<<<<<< HEAD
 - [Guía Mu Online · Magic Gladiator](https://guiamuonline.com/personajes/magic-gladiator)
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online Fanz · Magic Gladiator](https://www.muonlinefanz.com/guide/characters/mg/)
 - [Mu Online Guide · Magic Gladiator](https://guidemuonline.com/characters/magic-gladiator)
 - [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)

@@ -2,11 +2,7 @@
 title: Deep Dungeon
 description: Versión de alto nivel de Dungeon con cinco pisos, desde el nivel 770. Se entra desde Lorencia.
 weight: 21
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
-=======
-seasons: [s21, s20]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [deep dungeon, pisos, lorencia, holy angel, cuarta quest]
@@ -29,7 +25,6 @@ Deep Dungeon se añadió en la Season 12 EP2: es una versión profunda de Dungeo
 
 ## Pisos
 
-<<<<<<< HEAD
 Todos los pisos piden nivel 770 para entrar.
 
 | Piso | Nivel recomendado | Monstruos |
@@ -58,15 +53,6 @@ Todos los monstruos llevan delante el prefijo «Deep Dungeon» (por ejemplo, Dee
 | Poison Bull Fighter | 275 | 1.005.547 | 4.577 – 4.677 | 2.932 | 1.242 | 1.589 | 1.550 |
 | Dark Knight | 275 | 1.011.716 | 4.626 – 4.726 | 2.966 | 1.293 | 1.601 | 1.550 |
 | Gorgon | 300 | 1.122.758 | 4.925 – 5.025 | 2.989 | 1.356 | 1.700 | 1.550 |
-=======
-| Piso | Nivel recomendado | Monstruos |
-|---|---|---|
-| Deep Dungeon 1 | 770 – 800 | Deep Dungeon Skeleton Archer, Larva y Cyclops (nivel 170) |
-| Deep Dungeon 2 | 801 – 830 | Deep Dungeon Cyclops, Ghost y Skeleton Archer |
-| Deep Dungeon 3 | Pendiente | Deep Dungeon Skeleton Archer, Hellhound y Hell Spider |
-| Deep Dungeon 4 | Pendiente | Pendiente |
-| Deep Dungeon 5 | Pendiente | Pendiente |
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Drops
 
@@ -74,7 +60,6 @@ Jewels, objetos normales y excelentes, objetos Holy Angel excelentes y objetos e
 
 ## Fuentes
 
-<<<<<<< HEAD
 - [Guía Mu Online · Deep Dungeon](https://guiamuonline.com/mapas-mu-online/mapas-level-master/deep-dungeon-mapa)
 - [Guía Mu Online · Deep Dungeon 1](https://www.guiamuonline.com/mapas-mu-online/mapas-level-master/deep-dungeon-mapa/deep-dungeon-1-mapa)
 - [Guía Mu Online · Deep Dungeon 2](https://www.guiamuonline.com/mapas-mu-online/mapas-level-master/deep-dungeon-mapa/deep-dungeon-2-mapa)
@@ -82,8 +67,3 @@ Jewels, objetos normales y excelentes, objetos Holy Angel excelentes y objetos e
 - [Guía Mu Online · Deep Dungeon 4](https://guiamuonline.com/mapas-mu-online/mapas-level-master/deep-dungeon-mapa/deep-dungeon-4-mapa)
 - [Guía Mu Online · Deep Dungeon 5](https://guiamuonline.com/mapas-mu-online/mapas-level-master/deep-dungeon-mapa/deep-dungeon-5-mapa)
 - [Guía Mu Online · Monstruos de Deep Dungeon](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/deep-dungeon)
-=======
-- [Guía Mu Online · Mapas Deep Dungeon (S12 EP2)](https://www.guiamuonline.com/season12-updates/mapas-deep-dungeon-s12-ep2)
-- [Guía Mu Online · Deep Dungeon 2](https://www.guiamuonline.com/deep-dungeon-mapa/deep-dungeon-2-mapa)
-- [Guía Mu Online · Deep Dungeon 3](https://www.guiamuonline.com/deep-dungeon-mapa/deep-dungeon-3-mapa)
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

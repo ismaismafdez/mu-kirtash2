@@ -2,15 +2,9 @@
 title: White Wizard (Kundun Mephis)
 description: "Mago con dos líneas de armas opuestas: libros mágicos de Energía y bastones de Fuerza."
 weight: 12
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
-=======
-seasons: [s21, s20]
-status: demo
-updated: "2026-09"
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [white wizard, kundun mephis, light wizard, white mage, light master, shine wizard, luminous wizard, glory wizard, libros magicos]
 stats:
   - label: Tipo de combate
@@ -21,29 +15,21 @@ stats:
     value: "Pendiente"
   - label: Rol en grupo
     value: "Daño mágico"
-<<<<<<< HEAD
 related: [white-wizard-skills, quest-evolucion, primera-quest]
-=======
-related: [quest-evolucion, primera-quest]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Introducción
 
 El White Wizard, también conocido como Kundun Mephis o Light Wizard según la versión, es un mago muy particular: tiene **dos líneas de armas que piden estadísticas opuestas**. Sus libros mágicos no piden Fuerza y funcionan con Agilidad y Energía, mientras que sus bastones solo piden Fuerza y dan bastante más poder mágico.
 
-<<<<<<< HEAD
 En el año 1022, tras descubrirse la fortaleza Doppelganger, un sabio de MU aprendió a crear dobles. Con objetos que habían usado Kundun Mephis y Lemuria, creó copias de los dos, con su aspecto, memoria, habilidades y carácter, y las crió con las cualidades de un mago blanco. Ahora las envía a luchar contra las fuerzas de Kundun.
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Datos
 
 | Dato | Valor |
 |---|---|
 | Creación | Libre |
 | Ciudad inicial | Lorencia |
-<<<<<<< HEAD
 | Puntos por nivel | 5 (6 tras la 2.ª quest) |
 | Estadísticas iniciales | Fuerza 19, Agilidad 19, Vitalidad 15, Energía 30 |
 | Armas | Libros mágicos (Agilidad y Energía) y bastones de White Wizard (Fuerza). No usa escudos: en la espalda lleva capas. |
@@ -90,19 +76,12 @@ Desde la Season 9 EP2, al pasar ciertos valores de una estadística se gana un b
 | Defensa elemental | Defensa del Pentagram + Agilidad ÷ 6 + Energía ÷ 10 |
 | Por cada Master Level | 40 de SD, 1 de vida y 2 de maná |
 
-=======
-| Puntos por nivel | 5 por nivel (6 tras la 2.ª quest) |
-| Estadísticas iniciales | Fuerza 19, Agilidad 19, Vitalidad 15, Energía 30 |
-| Armas | Libros mágicos (Agilidad y Energía) y bastones de White Wizard (Fuerza). No usa escudos: en la espalda lleva capas. |
-
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Build
 
 La Energía sube el daño mágico y es el enfoque habitual para cazar. La Agilidad orienta la build al PvP. Si usas sus bastones, necesitarás además bastante Fuerza.
 
 {{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
 
-<<<<<<< HEAD
 ### Party recomendada
 
 - Kundun Mephis, Lemuria y Dark Knight
@@ -112,16 +91,10 @@ La Energía sube el daño mágico y es el enfoque habitual para cazar. La Agilid
 Lista completa de habilidades en su guía de skills.
 
 {{< guia "white-wizard-skills" >}}
-=======
-## Skills
-
-Lista de habilidades: {{< pendiente >}}
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Equipo
 
 - **Armas:** Libros mágicos (Agilidad y Energía) y bastones de White Wizard (Fuerza). No usa escudos: en la espalda lleva capas.
-<<<<<<< HEAD
 
 ### Capas y alas
 
@@ -135,9 +108,6 @@ Lista de habilidades: {{< pendiente >}}
 | Cape of Glory | Quinta clase | 1200 (5.ª quest) |
 
 {{< nota >}}La guía oficial de Webzen usa otros nombres para algunas de estas alas: 3.er nivel: **Cloak of Splendor** (aquí, White Cloak of Brilliance). Los de esta tabla vienen de Guía Mu Online. Lista completa en {{< relref "catalogo-alas-y-capas" >}}.{{< /nota >}}
-=======
-- Sets y alas recomendados por etapa: {{< pendiente >}}
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Progresión
 
@@ -155,7 +125,6 @@ Lista de habilidades: {{< pendiente >}}
 
 {{< consejo >}}Elige pronto qué línea de armas vas a usar: libros o bastones cambian por completo el reparto de puntos.{{< /consejo >}}
 
-<<<<<<< HEAD
 ## Vínculo con Lemuria
 
 Kundun Mephis y Lemuria (la clase Mage) son dobles buenos de los originales, creados por un sabio para derrotar al Kundun malvado. Por eso, cuando van en el mismo party, tienen dos buffs propios:
@@ -211,10 +180,6 @@ El Lemuria's Orb hace lo mismo para Lemuria (+10 % al ataque y la defensa elemen
 - [Webzen · Kundun Mephis y Lemuria](https://muonline.webzen.com/en/gameinfo/guide/detail/259)
 - [Webzen · Kundun y Lemuria: habilidades y equipo](https://muonline.webzen.com/en/gameinfo/guide/detail/266)
 - [Guía Mu Online · Kundun Mephis](https://guiamuonline.com/personajes/kundun-mephis)
-=======
-## Fuentes
-
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online Fanz · White Wizard](https://muonlinefanz.com/guide/characters/white-wizard/)
 - [MuOnline.net · White Wizard](https://muonline.net/guides/mu-online-white-wizard/)
 - [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)

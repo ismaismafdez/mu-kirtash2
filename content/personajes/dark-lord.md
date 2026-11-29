@@ -2,15 +2,9 @@
 title: Dark Lord
 description: "Líder de gremio con una estadística propia, Comando, y mascotas exclusivas. Se desbloquea a nivel 250."
 weight: 5
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
-=======
-seasons: [s21, s20]
-status: demo
-updated: "2026-09"
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [dl, lord, lord emperor, empire lord, force emperor, comando, command, dark horse, dark raven, cetro, lider]
 stats:
   - label: Tipo de combate
@@ -21,11 +15,7 @@ stats:
     value: "Media"
   - label: Rol en grupo
     value: "Líder de party y gremio, daño en PvP"
-<<<<<<< HEAD
 related: [dark-lord-skills, quest-evolucion, tercera-quest, valley-of-loren]
-=======
-related: [quest-evolucion, tercera-quest, valley-of-loren]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Introducción
@@ -34,18 +24,14 @@ El Dark Lord se diseñó como líder: es la clase pensada para dirigir gremios y
 
 Como el Magic Gladiator, empieza en su clase avanzada y no hace la 1.ª quest de evolución.
 
-<<<<<<< HEAD
 Apareció en la versión 0.99. Ataca a un solo objetivo, y sus mascotas ganan experiencia y suben de nivel con él. Su daño depende mucho de la Energía.
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Datos
 
 | Dato | Valor |
 |---|---|
 | Creación | Tener un personaje de nivel 250 |
 | Ciudad inicial | Lorencia |
-<<<<<<< HEAD
 | Puntos por nivel | 7 |
 | Estadísticas iniciales | Fuerza 26, Agilidad 20, Vitalidad 20, Energía 15, Comando 25 |
 | Armas | Cetros (scepters). |
@@ -101,19 +87,12 @@ Desde la Season 9 EP2, al pasar ciertos valores de una estadística se gana un b
 | Season 9 EP2 | Llegan las bonificaciones de stats; el Dark Horse y el Dark Raven suben hasta nivel 70 (antes 50) y el Raven gana efectos nuevos. |
 | Season 12 EP2 | La velocidad de ataque máxima queda limitada a 450. |
 
-=======
-| Puntos por nivel | 7 por nivel |
-| Estadísticas iniciales | Fuerza 26, Agilidad 20, Vitalidad 20, Energía 15, Comando 25 |
-| Armas | Cetros (scepters). |
-
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Build
 
 La Fuerza sube su daño y el Comando mejora sus mascotas. La Agilidad da un enfoque más defensivo y la Energía sube el poder de sus habilidades.
 
 {{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
 
-<<<<<<< HEAD
 ### Formas de jugarlo
 
 | Build | Cómo es |
@@ -127,13 +106,10 @@ La Fuerza sube su daño y el Comando mejora sus mascotas. La Agilidad da un enfo
 - Dark Lord, Summoner y Magic Gladiator
 - Dark Lord, Rage Fighter y Summoner
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Skills
 
 Habilidades más conocidas: Fire Scream (área), Force Wave, Chaotic Diseier y las habilidades de sus mascotas, como Earthshake con el Dark Horse.
 
-<<<<<<< HEAD
 - Sus skills se aprenden con pergaminos (Scrolls), no con orbs.
 - Tiene 3 skills de ataque (una pensada para party), una para invocar a los miembros del party y un buff que sube el daño crítico.
 
@@ -195,12 +171,6 @@ Efectos del Dark Raven desde la Season 9:
 | 35 | 535 | 288 |
 | 50 | 685 | 318 |
 | 70 | 885 | 358 |
-=======
-## Equipo
-
-- **Armas:** Cetros (scepters).
-- Sets y alas recomendados por etapa: {{< pendiente >}}
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Progresión
 
@@ -221,10 +191,7 @@ Empieza ya como clase avanzada, así que no hace la 1.ª quest de evolución ni 
 
 ## Fuentes
 
-<<<<<<< HEAD
 - [Guía Mu Online · Dark Lord](https://guiamuonline.com/personajes/dark-lord)
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 - [MU Online Fanz · Dark Lord](https://muonlinefanz.com/guide/characters/dl/)
 - [Namu Wiki · Clases de MU Online](https://en.namu.wiki/w/%EB%AE%A4%20%EC%98%A8%EB%9D%BC%EC%9D%B8/%ED%81%B4%EB%9E%98%EC%8A%A4)
 - [ViciadosMU · Clases de MU Online](https://viciadosmu.com.br/en/sobre-mu/classes-de-mu-online)

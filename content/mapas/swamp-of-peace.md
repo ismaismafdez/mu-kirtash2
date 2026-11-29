@@ -2,11 +2,7 @@
 title: Swamp of Peace
 description: Pantano para personajes Master Level a partir del nivel 400. Aquí vive la jefa Medusa.
 weight: 15
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
-=======
-seasons: [s21, s20]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 status: demo
 updated: "2026-09"
 tags: [pantano, medusa, master level, sapi, napin]
@@ -15,11 +11,7 @@ stats:
     value: Nivel 400
   - label: Tipo de zona
     value: Zona de caza Master Level
-<<<<<<< HEAD
 related: [la-cleon, segunda-quest, medusa]
-=======
-related: [la-cleon, segunda-quest]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Resumen
@@ -31,7 +23,6 @@ Swamp of Peace es un pantano pensado para personajes **Master Level**. Se añadi
 - Solo pueden entrar personajes de **nivel 400** o más.
 - Apareces en una zona segura con **4 portales** que llevan a la zona de caza.
 
-<<<<<<< HEAD
 {{< nota >}}Versión original: Swamp of Peace llegó en la Season 3 para Master Level (nivel 400) y se modificó en la Season 5 EP4. Tenía Sapi-Unus, Sapi-Duo, Sapi-Tres, Shadow Pawn, Shadow Knight, Shadow Look, Thunder Napin, Ghost Napin, Blaze Napin, Sapi Queen, Shadow Master, Napin Ice y la jefa Medusa.{{< /nota >}}
 
 ## Monstruos
@@ -78,15 +69,3 @@ Al morir suele soltar **9 o 10 objetos** al azar.
 - [Guía Mu Online · Swamp of Peace (Season 5)](https://guiamuonline.com/mapas-mu-online/mapas-level-master/swamp-of-peace/nuevo-swamp-of-peace)
 - [Guía Mu Online · Monstruos de Swamp of Peace](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/swamp-of-peace)
 - [Guía Mu Online · Evento Medusa](https://guiamuonline.com/eventos-mu-online/evento-boss/swamp-of-peace-medusa)
-=======
-## Monstruos
-
-Sapi-Unus, Sapi-Duo, Sapi-Tres, Sapi Queen, Shadow Pawn, Shadow Knight, Shadow Look, Shadow Master, Thunder Napin, Ghost Napin, Blaze Napin, Napin Ice y la jefa **Medusa**.
-
-Estadísticas: {{< pendiente >}}
-
-## Fuentes
-
-- [Guía Mu Online · Mapa Swamp of Peace](https://www.guiamuonline.com/swamp-of-peace-mapa)
-- [Guía Mu Online · Evento Swamp of Peace](https://www.guiamuonline.com/boss/swamp-of-peace-evento)
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581

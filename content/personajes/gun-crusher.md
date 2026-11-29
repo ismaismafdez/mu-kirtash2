@@ -2,15 +2,9 @@
 title: Gun Crusher
 description: "Tirador con pistolas mágicas que ataca a distancia. Evoluciona hasta Magnus Gun Crusher."
 weight: 11
-<<<<<<< HEAD
 seasons: [s22, s21, s20]
 status: demo
 updated: "2026-11"
-=======
-seasons: [s21, s20]
-status: demo
-updated: "2026-09"
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 tags: [gc, gun crasher, pistolero, gun breaker, master gun breaker, highest gun breaker, magnus gun crusher, magic gun]
 stats:
   - label: Tipo de combate
@@ -21,28 +15,20 @@ stats:
     value: "Pendiente"
   - label: Rol en grupo
     value: "Daño mágico a distancia"
-<<<<<<< HEAD
 related: [gun-crusher-skills, quest-evolucion, primera-quest]
-=======
-related: [quest-evolucion, primera-quest]
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ---
 
 ## Introducción
 
 El Gun Crusher lucha a distancia con **pistolas mágicas** (magic guns). Su daño depende sobre todo de la Energía, que sube el daño mágico y elemental.
 
-<<<<<<< HEAD
 El imperio de MU creó en secreto la Orden Imperial para hacer frente a Kundun. Un niño huérfano llamado Fisher fue secuestrado y sometido a un entrenamiento brutal. Lo superó, perdió su ego y se convirtió en un servidor leal del imperio. Su primera misión como Gun Crusher es exterminar monstruos, y para ello parte hacia Elveland.
 
-=======
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Datos
 
 | Dato | Valor |
 |---|---|
 | Creación | Pendiente |
-<<<<<<< HEAD
 | Ciudad inicial | Elveland |
 | Puntos por nivel | 5 (6 tras la 2.ª quest) |
 | Estadísticas iniciales | Fuerza 20, Agilidad 18, Vitalidad 20, Energía 25 |
@@ -89,20 +75,12 @@ Desde la Season 9 EP2, al pasar ciertos valores de una estadística se gana un b
 | Daño elemental | Daño del Pentagram + Energía ÷ 9 (mín.) o ÷ 6 (máx.) |
 | Defensa elemental | Defensa del Pentagram + Agilidad ÷ 3 |
 
-=======
-| Ciudad inicial | Pendiente |
-| Puntos por nivel | 5 por nivel (6 tras la 2.ª quest) |
-| Estadísticas iniciales | Fuerza 20, Agilidad 18, Vitalidad 20, Energía 25 |
-| Armas | Pistolas mágicas (magic guns). |
-
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 ## Build
 
 La Energía sube el daño mágico, el daño elemental y el maná. La Agilidad mejora la defensa y la tasa de ataque en PvP.
 
 {{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
 
-<<<<<<< HEAD
 ### Party recomendada
 
 - Gun Crusher, Rune Wizard y Grow Lancer
@@ -112,16 +90,10 @@ La Energía sube el daño mágico, el daño elemental y el maná. La Agilidad me
 Lista completa de habilidades en su guía de skills.
 
 {{< guia "gun-crusher-skills" >}}
-=======
-## Skills
-
-Lista de habilidades: {{< pendiente >}}
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Equipo
 
 - **Armas:** Pistolas mágicas (magic guns).
-<<<<<<< HEAD
 
 ### Alas
 
@@ -137,9 +109,6 @@ Lista de habilidades: {{< pendiente >}}
 {{< nota >}}La guía oficial de Webzen usa otros nombres para algunas de estas alas: 3.er nivel: **Wings of Accuracy** (aquí, Wings of Hit); 4.º nivel: **Wings of Bloodshed** (aquí, Bloody Wings). Los de esta tabla vienen de Guía Mu Online. Lista completa en {{< relref "catalogo-alas-y-capas" >}}.{{< /nota >}}
 
 {{< nota >}}La fuente atribuye por error las alas de nivel 215 y 290 al Soul Master; por la progresión, corresponden al Gun Breaker.{{< /nota >}}
-=======
-- Sets y alas recomendados por etapa: {{< pendiente >}}
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
 
 ## Progresión
 
@@ -157,7 +126,6 @@ Lista de habilidades: {{< pendiente >}}
 
 {{< consejo >}}Su objeto para la 1.ª quest de evolución es el Tear of Elf, igual que el de la Fairy Elf.{{< /consejo >}}
 
-<<<<<<< HEAD
 ## Habilidades exclusivas y NPC
 
 | Habilidad | NPC (lugar) | Elemento |
@@ -205,9 +173,3 @@ Para el equipo de temporadas posteriores (Blue Eye, Silver Heart, Manticore y al
 - [MU Online Fanz · Gun Crusher](https://muonlinefanz.com/guide/characters/gun-crusher/)
 - [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)
 - [Webzen · Gun Crusher](https://muonline.webzen.com/en/gameinfo/guide/detail/20)
-=======
-## Fuentes
-
-- [MU Online Fanz · Gun Crusher](https://muonlinefanz.com/guide/characters/gun-crusher/)
-- [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)
->>>>>>> 23d5fe276eaf8d32fbdc2b5838776edb06b2f581
