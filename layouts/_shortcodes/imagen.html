@@ -1,0 +1,8 @@
+{{- /* {{< imagen src="img/..." alt="..." origen="URL" >}}: muestra la imagen si existe en static/; si no, un aviso de imagen pendiente */ -}}
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" -}}
+{{- if fileExists (printf "static/%s" $src) -}}
+<figure class="guide-image"><img src="{{ $src | relURL }}" alt="{{ $alt }}" loading="lazy"><figcaption>{{ $alt }}</figcaption></figure>
+{{- else -}}
+<p class="pending">Imagen pendiente de recrear: {{ $alt }}</p>
+{{- end -}}

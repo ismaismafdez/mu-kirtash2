@@ -2,7 +2,7 @@
 title: Noria
 description: Aldea de las elfas en lo profundo del bosque. Punto de partida de la Fairy Elf y hogar del Chaos Goblin.
 weight: 2
-seasons: [s21, s20]
+seasons: [s22, s21, s20]
 status: demo
 updated: "2026-09"
 tags: [elfa, fairy elf, chaos goblin, chaos machine, inicio, principiantes]
@@ -16,7 +16,7 @@ related: [lorencia, kalima]
 
 ## Resumen
 
-Noria es la aldea de las elfas, escondida en el bosque del extremo este del continente. Es donde empieza la **Fairy Elf**, y sus alrededores son una de las primeras zonas de caza del juego, con monstruos a partir del nivel 3.
+Noria es la aldea de las elfas, escondida en lo más profundo del bosque del continente. Las elfas mantienen el equilibrio del mundo y lo protegen, pero tras la vuelta de Kundun han tenido que pedir ayuda a las demás razas. Es donde empieza la **Fairy Elf**, y sus alrededores son una de las primeras zonas de caza del juego, con monstruos a partir del nivel 3.
 
 En el pueblo vive el **Chaos Goblin**, que maneja la máquina de combinaciones (Chaos Machine) usada para crear y mejorar objetos con Jewel of Chaos. Noria es además el paso hacia Atlans.
 
@@ -28,7 +28,7 @@ En el pueblo vive el **Chaos Goblin**, que maneja la máquina de combinaciones (
 | Portal hacia | Nivel mínimo |
 |---|---|
 | Lorencia | 10 |
-| Atlans | Pendiente |
+| Atlans | 50 |
 
 ## Monstruos
 
@@ -40,10 +40,19 @@ En el pueblo vive el **Chaos Goblin**, que maneja la máquina de combinaciones (
 | Beetle Monster | 10 | 180 | 30 – 40 | 10 | 10 |
 | Hunter | 13 | 240 | 40 – 48 | 13 | 13 |
 | Forest Monster | 15 | 320 | 50 – 58 | 15 | 15 |
+| Agon | 16 | 400 | 55 – 62 | 16 | 16 |
 | Stone Golem | 18 | 465 | 62 – 68 | 20 | 20 |
-| Agon | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
 
-{{< nota >}}Estadísticas de las versiones clásicas del juego: pueden variar en las Seasons actuales.{{< /nota >}}
+### Cómo es cada uno
+
+- **Goblin:** criatura deformada por la energía maligna que trajo la resurrección de Kundun.
+- **Chain Scorpion:** escorpión muy común en Noria. Se mueve rápido y ataca por sorpresa.
+- **Elite Goblin:** capitán de los goblins. Ataca a cualquier ser vivo cercano siguiendo las órdenes de Kundun.
+- **Beetle Monster:** insecto mutado que abunda en el oeste de Noria y ataca en picado desde el aire.
+- **Hunter:** secuaz de Kundun experto en ballesta. Dispara a todo el que no sea de su bando.
+- **Forest Monster:** nacido de espíritus malignos fusionados a la fuerza. Caza en grupo por el norte y el este, con patas fuertes y grandes garras.
+- **Agon:** guardián del infierno que roba almas y lucha con una espada en cada mano. Suele ir solo por el norte de Noria y pega fuerte.
+- **Stone Golem:** criatura de roca con un espíritu atrapado dentro. Lenta pero muy fuerte; se ve sobre todo en el este. Muchos se han capturado para trabajar en las minas.
 
 ## NPCs
 
@@ -53,6 +62,6 @@ Resto de NPCs y coordenadas: {{< pendiente >}}
 
 ## Fuentes
 
-- [Guía Mu Online · Mapa Noria](https://www.guiamuonline.com/noria-mapa)
-- [Guía Mu Online · Monstruos de Noria](https://www.guiamuonline.com/noria-monstruos)
+- [Guía Mu Online · Mapa Noria](https://guiamuonline.com/mapas-mu-online/mapas-level-normal/mapa-noria)
+- [Guía Mu Online · Monstruos de Noria](https://guiamuonline.com/monstruos-mu-online/monstruos-level-normal/noria)
 - [MU.lv · Noria](https://mu.lv/guides/map/ebmw)

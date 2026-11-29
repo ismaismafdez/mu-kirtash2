@@ -57,6 +57,21 @@ En `tools/importar/` hay un importador que crea todas las guías a partir de
 guiamuonline.com, redactadas con palabras propias. Instrucciones en
 [`tools/importar/README.md`](tools/importar/README.md).
 
+## Herramientas
+
+Los buscadores y calculadoras de `content/herramientas/` leen sus datos de
+`data/herramientas/*.json`, que se generan a partir de las tablas de las guías
+(monstruos, catálogos de items, tablas de experiencia, sets ancient y especialización de stats).
+Después de cambiar esas tablas, vuelve a generarlos:
+
+```bash
+python3 tools/herramientas/extraer.py
+```
+
+El código está en `assets/js/herramientas.js` y se inserta con `{{< herramienta "id" >}}`.
+
+Ids disponibles: `monstruos`, `items`, `experiencia`, `especializacion`, `sets`, `drops`, `clases` (calculadora de stats), `mejora`, `alas`, `horarios`, `opciones` y `armas`.
+
 ## Estructura
 
 ```
@@ -85,7 +100,7 @@ Genera el sitio con `hugo --minify`: el resultado queda en `public/`.
 - Output directory: `public`
 - Variable de entorno: `HUGO_VERSION` = `0.166.0`
 
-Después cambia `baseURL` en `hugo.toml` por la dirección final.
+Después cambia `baseURL` en `hugo.toml` por la dirección final: de ella salen las URL canónicas, las de Open Graph, el `sitemap.xml` (481 páginas) y la línea `Sitemap:` de `robots.txt`. Cuando esté publicada, da de alta el sitemap en Google Search Console.
 
 **GitHub Pages**: el flujo `.github/workflows/hugo.yml` ya está incluido. Activa
 *Settings → Pages → Source: GitHub Actions* y cada push a `main` publica la web.
