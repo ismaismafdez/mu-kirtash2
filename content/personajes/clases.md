@@ -2,7 +2,7 @@
 title: Todas las clases
 description: Tabla con las 16 clases de MU Online, cómo se crean, su estadística principal y su línea de evolución completa.
 weight: 0
-seasons: [s21, s20]
+seasons: [s22, s21, s20]
 status: demo
 updated: "2026-09"
 tags: [clases, personajes, evolucion, comparativa, cual elegir]
@@ -27,17 +27,17 @@ Cada clase evoluciona completando las quests de evolución. Las que empiezan com
 | [Fairy Elf]({{< relref "fairy-elf" >}}) | Libre | Agilidad (ataque) o Energía (soporte) | Soporte con buffs y cura, o daño a distancia |
 | [Magic Gladiator]({{< relref "magic-gladiator" >}}) | Tener un personaje de nivel 220 | Fuerza o Energía | Daño físico o mágico |
 | [Dark Lord]({{< relref "dark-lord" >}}) | Tener un personaje de nivel 250 | Fuerza y Comando | Líder de party y gremio, daño en PvP |
-| [Summoner]({{< relref "summoner" >}}) | Libre | Energía | Daño mágico y debuffs |
-| [Rage Fighter]({{< relref "rage-fighter" >}}) | Pendiente | Fuerza y Vitalidad | Daño físico y buffs de grupo |
-| [Grow Lancer]({{< relref "grow-lancer" >}}) | Tener un personaje de nivel 220 y comprar la clase (WCoin) | Fuerza y Agilidad | Daño físico |
+| [Summoner]({{< relref "summoner" >}}) | Summoner Card (tienda del juego) | Energía | Daño mágico y debuffs |
+| [Rage Fighter]({{< relref "rage-fighter" >}}) | Tener un personaje de nivel 150 | Fuerza y Vitalidad | Daño físico y buffs de grupo |
+| [Grow Lancer]({{< relref "grow-lancer" >}}) | Tener un personaje de nivel 200 | Fuerza y Agilidad | Daño físico |
 | [Rune Wizard]({{< relref "rune-wizard" >}}) | Pendiente | Energía | Daño mágico |
-| [Slayer]({{< relref "slayer" >}}) | Pendiente | Agilidad y Fuerza | Daño físico |
+| [Slayer]({{< relref "slayer" >}}) | Libre | Agilidad y Fuerza | Daño físico |
 | [Gun Crusher]({{< relref "gun-crusher" >}}) | Pendiente | Energía | Daño mágico a distancia |
 | [White Wizard (Kundun Mephis)]({{< relref "white-wizard" >}}) | Libre | Energía o Fuerza | Daño mágico |
-| [Lemuria (Mage)]({{< relref "lemuria" >}}) | Pendiente | Energía | Daño mágico |
+| [Lemuria (Mage)]({{< relref "lemuria" >}}) | Libre | Energía | Daño mágico |
 | [Illusion Knight]({{< relref "illusion-knight" >}}) | Libre | Agilidad | Daño físico en área |
-| [Alchemist]({{< relref "alchemist" >}}) | Pendiente | Pendiente | Pendiente |
-| [Crusader]({{< relref "crusader" >}}) | Pendiente | Pendiente | Primera línea |
+| [Alchemist]({{< relref "alchemist" >}}) | Libre | Energía | Daño mágico |
+| [Crusader]({{< relref "crusader" >}}) | Libre | Fuerza | Primera línea |
 
 ## Progresión
 

@@ -2,9 +2,9 @@
 title: Slayer
 description: "Guerrero ágil con espadas cortas y ataques muy rápidos. Evoluciona hasta Rogue Slayer."
 weight: 10
-seasons: [s21, s20]
+seasons: [s22, s21, s20]
 status: demo
-updated: "2026-09"
+updated: "2026-11"
 tags: [slayer, royal slayer, master slayer, slaughterer, rogue slayer, espadas cortas, agilidad, rapido]
 stats:
   - label: Tipo de combate
@@ -15,22 +15,71 @@ stats:
     value: "Media – alta"
   - label: Rol en grupo
     value: "Daño físico"
-related: [quest-evolucion, primera-quest]
+related: [slayer-skills, quest-evolucion, primera-quest]
 ---
 
 ## Introducción
 
 El Slayer es un luchador muy rápido que combina velocidad de ataque, evasión y golpes críticos. Es una clase pensada para quien prefiere moverse mucho y encadenar ataques.
 
+Una criatura creada como arma de matanza, que une la inteligencia humana con el rastreo de los murciélagos. Fue ejecutado por traicionar a Kundun, su madre lo devolvió a la vida, y ahora lucha para acabar con él.
+
 ## Datos
 
 | Dato | Valor |
 |---|---|
-| Creación | Pendiente |
+| Creación | Disponible desde el principio, sin requisitos |
 | Ciudad inicial | Lorencia |
-| Puntos por nivel | 5 por nivel (6 tras la 2.ª quest) |
-| Estadísticas iniciales | Vitalidad 15 y Energía 10. Fuerza y Agilidad: pendiente. |
+| Puntos por nivel | 5 (6 tras la 2.ª quest) |
+| Estadísticas iniciales | Fuerza 28, Agilidad 30, Vitalidad 15, Energía 10 |
 | Armas | Espadas cortas (short swords). |
+
+### Estadísticas iniciales
+
+| Dato | Valor |
+|---|---|
+| Puntos por nivel | 5 |
+| Fuerza | 28 |
+| Agilidad | 30 |
+| Vitalidad | 15 |
+| Energía | 10 |
+| Vida inicial | 130 |
+| Maná inicial | 10 |
+| Vida por nivel | 1,5 |
+| Maná por nivel | 1 |
+| Vida por punto de Vitalidad | 3 |
+| Maná por punto de Energía | 1 |
+
+### Bonificación de stats
+
+Desde la Season 9 EP2, al pasar ciertos valores de una estadística se gana un bono extra:
+
+| Bono | Estadística | Tramo 1 | Tramo 2 | Tramo 3 |
+|---|---|---|---|---|
+| Increase Damage | Agilidad | 1 – 1.800: 0 – 10 % | 1.801 – 2.100: 10 – 30 % | 2.101 – 3.000: 30 – 45 % |
+| Increase Defense Rate (PvM) | Agilidad | 1 – 1.800: 0 – 10 % | 1.801 – 2.100: 10 – 30 % | 2.101 – 3.000: 30 – 45 % |
+
+### Fórmulas
+
+| Concepto | Fórmula |
+|---|---|
+| Daño mínimo | Fuerza ÷ 9 |
+| Daño máximo | Fuerza ÷ 4 |
+| Daño mágico | Energía ÷ 9 (mín.) a Energía ÷ 4 (máx.) |
+| Tasa de ataque (PvM) | Nivel × 5 + Agilidad × 1,5 + Fuerza ÷ 4 |
+| Tasa de ataque (PvP) | Nivel × 3 + Agilidad × 4 |
+| Defensa | Agilidad ÷ 5 + defensa del escudo |
+| Velocidad de ataque (física y mágica) | Agilidad ÷ 12 |
+| Tasa de defensa (PvM) | Agilidad ÷ 3 + tasa de defensa del escudo |
+| Tasa de defensa (PvP) | Nivel × 2 + Agilidad × 0,25 |
+| Daño elemental | Daño del Pentagram + Energía ÷ 9 (mín.) o ÷ 6 (máx.) |
+| Defensa elemental | Defensa del Pentagram + Agilidad ÷ 3 |
+
+### Cambios por Season
+
+| Season | Cambio |
+|---|---|
+| Season 22 EP1 | Mejora de stats: nueva opción **Darkness Attack Power**, que crece con los stats, y se quita *Skill Attack Power (%)*. **Pierce Attack** gana alcance y su debuff del Skill Enhance pasa a ser Bleeding o Freeze. Se reinician stats, Master Skill Tree y Skill Enhance. Cambian la velocidad de ataque máxima y el daño, consumo, alcance y número de golpes de algunas skills. Ver {{< relref "actualizacion-season-22" >}}. |
 
 ## Build
 
@@ -38,14 +87,35 @@ La Agilidad es su estadística principal: sube la velocidad de ataque, la evasi�
 
 {{< nota >}}El reparto ideal cambia según el servidor, el equipo y si juegas caza, eventos o PvP.{{< /nota >}}
 
+### Party recomendada
+
+- Slayer, Dark Knight y Summoner
+
 ## Skills
 
-Lista de habilidades: {{< pendiente >}}
+Lista completa de habilidades en su guía de skills.
+
+- Empieza con su Muun exclusivo, **Desmodus**: se obtiene haciendo clic derecho sobre su huevo. Con 3 estrellas tiene la skill Increase Attack Speed (no funciona en PvP), y durante 30 días ese efecto se duplica.
+- El Desmodus crece con las quests de clase: las tres primeras dan un Desmodus de nivel 1 y la cuarta, una Desmodus Evolution Stone.
+
+{{< guia "slayer-skills" >}}
 
 ## Equipo
 
 - **Armas:** Espadas cortas (short swords).
-- Sets y alas recomendados por etapa: {{< pendiente >}}
+
+### Alas
+
+| Nombre | Clase | Nivel |
+|---|---|---|
+| Wings of Satan | Slayer | 180 |
+| Wing of Dragon | Royal Slayer | 290 |
+| Wings of Chaos | Royal Slayer | 400 |
+| Wings of Silence | Master Slayer | 400 |
+| Wing of Condemnation | Slaughterer | 800 (4.ª quest) |
+| Wings of Mercy | Quinta clase | 1200 (5.ª quest) |
+
+{{< nota >}}La guía oficial de Webzen usa otros nombres para algunas de estas alas: 4.º nivel: **Wings of Conviction** (aquí, Wing of Condemnation); 5.º nivel: **Wings of Lilac** (aquí, Wings of Mercy, nombre que la guía de Webzen solo usa en la lista de Wing Cores). Los de esta tabla vienen de Guía Mu Online. Lista completa en {{< relref "catalogo-alas-y-capas" >}}.{{< /nota >}}
 
 ## Progresión
 
@@ -65,6 +135,8 @@ Lista de habilidades: {{< pendiente >}}
 
 ## Fuentes
 
+- [Guía Mu Online · Slayer](https://guiamuonline.com/personajes/slayer)
 - [MU Online Fanz · Slayer](https://muonlinefanz.com/guide/characters/slayer/)
 - [MU Online AI · Slayer](https://www.muonline.ai/guide/en/slayer.html)
 - [MU Online AI · Guía de quests de clase](https://www.muonline.ai/guide/en/muonline-class-quests)
+- [Webzen · Slayer](https://muonline.webzen.com/en/gameinfo/guide/detail/19)

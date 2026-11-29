@@ -1,0 +1,14 @@
+{{- /* {{< herramienta "monstruos" >}}: monta una herramienta interactiva con sus datos de data/herramientas/<id>.json */ -}}
+{{- $id := .Get 0 -}}
+{{- $datos := index hugo.Data.herramientas $id -}}
+{{- if not $datos }}{{ errorf "herramienta: no existe data/herramientas/%s.json (ejecuta tools/herramientas/extraer.py)" $id }}{{ end -}}
+<div class="tool" data-tool="{{ $id }}">
+  <p class="tool-loading">Cargando la herramienta…</p>
+  <noscript><p class="pending">Esta herramienta necesita JavaScript.</p></noscript>
+</div>
+<script type="application/json" id="tool-data-{{ $id }}">{{ $datos | jsonify | safeJS }}</script>
+{{- if not (.Page.Scratch.Get "tool-js") }}
+{{- .Page.Scratch.Set "tool-js" true }}
+{{- $js := resources.Get "js/herramientas.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
+{{- end }}

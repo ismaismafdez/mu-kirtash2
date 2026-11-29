@@ -2,9 +2,9 @@
 title: 1.ª Quest de Evolución
 description: Primera evolución de clase a nivel 150 con Sebina the Priest en Devias. Dos misiones de búsqueda de objetos.
 weight: 2
-seasons: [s21, s20]
+seasons: [s22, s21, s20]
 status: demo
-updated: "2026-09"
+updated: "2026-11"
 tags: [primera quest, 1er quest, sebina, sevina, scroll of emperor, broken sword, tear of elf, soul of wizard, abyssal eye, blade knight, soul master, muse elf]
 stats:
   - label: Nivel requerido
@@ -49,7 +49,7 @@ Todas las clases buscan el **Scroll of Emperor**. No depende de un número concr
 | Atlans | Vepar, Valkyrie |
 | Lost Tower | Shadow, Poison Shadow, Cursed Wizard, Death Cow, Devil |
 
-El pergamino no se puede comerciar, vender ni robar. Llévalo a Sebina para completar la misión.
+No hay límite de tiempo ni de monstruos. El pergamino no se puede comerciar, vender ni robar. Llévalo a Sebina para completar la misión.
 
 ### Misión 2: objeto de clase
 
@@ -72,7 +72,7 @@ Caen de estos monstruos:
 
 Tampoco se pueden comprar ni intercambiar. Entrégalo a Sebina y el personaje evoluciona.
 
-{{< nota >}}Las fuentes no coinciden sobre si el objeto de la misión 2 se puede conseguir en party. Si no te cae, prueba a cazar sin grupo.{{< /nota >}}
+El objeto de la misión 2 cae de **cualquier monstruo** de Lost Tower, Atlans y Tarkan (los de la tabla son los más habituales) y **se puede conseguir en party**.
 
 ## Recompensas
 
@@ -83,6 +83,6 @@ Tampoco se pueden comprar ni intercambiar. Entrégalo a Sebina y el personaje ev
 
 ## Fuentes
 
-- [Guía Mu Online · 1er Quest de Evolución](https://www.guiamuonline.com/1er-quest)
+- [Guía Mu Online · 1er Quest de Evolución](https://guiamuonline.com/quest-mu-online/1er-quest)
 - [MU Online Wiki (Fandom) · Guía de la 1ra Quest](https://muonline.fandom.com/es/wiki/Gu%C3%ADa_de_la_1ra_Quest)
 - [GuíaMU · Primera Quest](https://guiamu.com/primera-quest/)

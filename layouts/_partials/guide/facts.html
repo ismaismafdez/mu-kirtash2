@@ -1,4 +1,4 @@
-{{- /* Ficha rápida: campos de la categoría + stats de la guía. Sin valor = Pendiente */ -}}
+{{- /* Ficha rápida: campos de la categoría + stats de la guía. Los campos de categoría sin valor no se muestran */ -}}
 {{- $stats := .page.Params.stats | default (slice) -}}
 {{- $given := dict -}}
 {{- range $stats }}{{ $given = merge $given (dict .label .value) }}{{ end -}}
@@ -6,7 +6,7 @@
   {{- range $stats }}{{ if not (in $.cat.fields .label) }}
   <div class="fact"><dt>{{ .label }}</dt>{{ with .value }}<dd>{{ . }}</dd>{{ else }}<dd class="is-pending">Pendiente</dd>{{ end }}</div>
   {{- end }}{{ end }}
-  {{- range .cat.fields }}
-  <div class="fact"><dt>{{ . }}</dt>{{ with index $given . }}<dd>{{ . }}</dd>{{ else }}<dd class="is-pending">Pendiente</dd>{{ end }}</div>
-  {{- end }}
+  {{- range $f := .cat.fields }}{{ with index $given $f }}
+  <div class="fact"><dt>{{ $f }}</dt><dd>{{ . }}</dd></div>
+  {{- end }}{{ end }}
 </dl>

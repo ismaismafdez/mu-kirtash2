@@ -8,7 +8,7 @@
 'use strict';
 
 const body = document.body;
-const DEFAULT_SEASON = body.dataset.defaultSeason || 's21';
+const DEFAULT_SEASON = body.dataset.defaultSeason || 's22';
 const INDEX_URL = body.dataset.index || '/index.json';
 const GROUP_LIMIT = parseInt(body.dataset.groupLimit, 10) || 6;
 const IS_CATALOG = body.dataset.kind === 'home' || body.dataset.kind === 'section';

@@ -2,7 +2,7 @@
 title: Ampliar inventario y baúl
 description: Tres misiones de Zyro para conseguir un segundo baúl y dos mochilas extra de inventario.
 weight: 11
-seasons: [s21, s20]
+seasons: [s22, s21, s20]
 status: demo
 updated: "2026-09"
 tags: [inventario, baul, vault, zyro, magic backpack, vault expansion certificate]
@@ -18,7 +18,7 @@ related: [lost-tower, atlans, icarus]
 
 ## Resumen
 
-El **Wandering Merchant Zyro** ofrece tres misiones para ampliar el espacio: una para el baúl y dos para el inventario.
+El **Wandering Merchant Zyro** ofrece tres misiones para ampliar el espacio: una para el baúl y dos para el inventario. Se añadieron en la Season 6 EP2.
 
 {{< nota >}}En algunas versiones oficiales estas ampliaciones solo se consiguen en la tienda del juego (Mu Item Shop, tecla **X**).{{< /nota >}}
 
@@ -46,6 +46,6 @@ Para activar la recompensa:
 
 ## Fuentes
 
-- [Guía Mu Online · Quest de Inventario y Baúl](https://www.guiamuonline.com/quest-de-inventario-y-baul)
+- [Guía Mu Online · Quest de Inventario y Baúl](https://guiamuonline.com/quest-mu-online/quest-de-inventario-y-baul)
 - [Guías MU · Quest de Inventario y Baúl](https://guiasmu.com/quest-de-inventario-y-baul-en-mu-online/)
 - [Muonline Areax · Quest de Inventario y Baúl](https://www.muonlineareax.com/guias/quest/quest-de-inventario-y-baul/)

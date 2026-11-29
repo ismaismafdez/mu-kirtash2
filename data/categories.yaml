@@ -65,3 +65,35 @@
   blurb: Mecánicas y sistemas del juego explicados paso a paso.
   template: [Resumen, Funcionamiento, Progresión, Consejos]
   fields: [Tipo, Desbloqueo, Recursos, Nivel requerido]
+- id: como-jugar
+  label: Cómo jugar
+  singular: Guía básica
+  icon: tip
+  color: "#8fd18a"
+  blurb: Lo básico del juego y sus sistemas generales, paso a paso.
+  template: [Resumen, Contenido, Consejos]
+  fields: [Tipo, Desbloqueo, Recursos, Nivel requerido]
+- id: actualizaciones
+  label: Actualizaciones
+  singular: Actualización
+  icon: archive
+  color: "#b0a58f"
+  blurb: Notas de cada versión del juego, de la 0.50 a la Season 22.
+  template: [Resumen, Novedades]
+  fields: [Tipo, Desbloqueo, Recursos, Nivel requerido]
+- id: item-drop
+  label: Item Drop
+  singular: Drop
+  icon: drop
+  color: "#e7b36a"
+  blurb: Qué objetos suelta cada mapa, evento y jefe.
+  template: [Resumen, Drop normal, Drop excellent]
+  fields: [Tipo, Requisitos, Clases, Obtención]
+- id: herramientas
+  label: Herramientas
+  singular: Herramienta
+  icon: tool
+  color: "#6fd3c9"
+  blurb: Buscadores y calculadoras que usan los datos de las guías.
+  template: [Resumen, Herramienta]
+  fields: [Tipo, Datos, Fuente de los datos]

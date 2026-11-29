@@ -2,9 +2,9 @@
 title: 3.ª Quest de Evolución
 description: Tercera evolución de clase con Apostle Devin en Crywolf. Tres misiones entre nivel 380 y 400 que terminan en el Refuge of Balgass.
 weight: 4
-seasons: [s21, s20]
+seasons: [s22, s21, s20]
 status: demo
-updated: "2026-09"
+updated: "2026-11"
 tags: [tercera quest, 3ra quest, devin, apostle devin, crywolf, barracks of balgass, refuge, dark elf, master level]
 stats:
   - label: Nivel requerido
@@ -37,7 +37,7 @@ Consigue estos tres objetos y entrégaselos a Devin:
 | Objeto | Monstruo | Mapa |
 |---|---|---|
 | Flame of Death Beam Knight | Death Beam Knight | Tarkan 2 |
-| Horn of Hell Maine | Hell Maine | Aida |
+| Horn of Hell Maine | Hell Maine | Aida 2 |
 | Feather of Phoenix of Darkness | Phoenix of Darkness | Icarus |
 
 ### Misión 2: Barracks of Balgass (nivel 400, 7.000.000 de zen)
@@ -48,15 +48,43 @@ Consigue estos tres objetos y entrégaselos a Devin:
 
 {{< nota >}}Según la versión, piden 10 o 20 soldados de cada especie. Si pierdes la cuenta, habla con Devin para reiniciarla.{{< /nota >}}
 
+Solo se entra en los cuarteles para hacer esta quest. Sus monstruos:
+
+| Monstruo | Nivel | Vida | Daño | Defensa | Tasa de defensa |
+|---|---|---|---|---|---|
+| Balram | 117 | 75.000 | 550 – 650 | 480 | 370 |
+| Death Spirit | 118 | 85.000 | 580 – 680 | 490 | 390 |
+| Soram | 119 | 90.000 | 600 – 700 | 500 | 390 |
+
 ### Misión 3: Refuge of Balgass (nivel 400, 10.000.000 de zen)
 
 1. Dentro de los cuarteles, habla con el **Gatekeeper** (119, 168) para pasar al Refuge of Balgass.
 2. Derrota a la **Dark Elf**.
 3. Vuelve con Devin para completar la evolución.
 
-| Jefe | Nivel | Vida | Daño | Defensa | Reaparición |
-|---|---|---|---|---|---|
-| Dark Elf | 128 | 1.500.000 | 800 – 900 | 900 | Cada 3 horas |
+| Jefe | Nivel | Vida | Daño | Defensa | Tasa de defensa | Reaparición |
+|---|---|---|---|---|---|---|
+| Dark Elf | 128 | 1.500.000 | 800 – 900 | 900 | 400 | Cada 3 horas |
+
+### En party
+
+- En las misiones 2 y 3, cada muerte cuenta para todos los miembros del party que tengan la misión activa.
+- Si ya terminaste esa misión (o aún no la tienes), tus muertes no te suman, pero sí a tus compañeros.
+- En la misión 1, los objetos también se pueden conseguir en party.
+
+### Qué cambia con la tercera clase
+
+| Primera clase | Segunda clase | Tercera clase |
+|---|---|---|
+| Dark Knight | Blade Knight | Blade Master |
+| Dark Wizard | Soul Master | Grand Master |
+| Fairy Elf | Muse Elf | High Elf |
+| Summoner | Bloody Summoner | Dimension Master |
+| Magic Gladiator | — | Duel Master |
+| Dark Lord | — | Lord Emperor |
+| Rage Fighter | — | Fist Master |
+
+Cada tercera clase puede usar los objetos y habilidades de sus clases anteriores.
 
 ## Recompensas
 
@@ -72,7 +100,8 @@ Consigue estos tres objetos y entrégaselos a Devin:
 
 ## Fuentes
 
-- [Guía Mu Online · 3er Quest de Evolución](https://www.guiamuonline.com/3er-quest)
+- [Guía Mu Online · 3ra Quest de Evolución](https://guiamuonline.com/quest-mu-online/3er-quest)
+- [Guía Mu Online · Monstruos de Barracks of Balgass](https://guiamuonline.com/monstruos-mu-online/monstruos-level-master/barracks-of-balgass)
 - [MU Online Fanz · 3rd Class Upgrade](https://muonlinefanz.com/guide/quests/3rd-class-upgrade/)
 - [Guías MuWisp · 3ra Quest](https://guias.muwisp.com/3ra-quest-evolucion/)
 - [Almacén Gamer TV · Tercera evolución](https://almacengamertv.com/tercera-evolucion/)

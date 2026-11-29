@@ -1,6 +1,6 @@
 {{- $page := . -}}
 {{- $current := cond .IsHome "" .Section -}}
-<li><a class="nav-link{{ if .IsHome }} is-active{{ end }}" href="{{ "/" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>
+<li><a class="nav-link{{ if .IsHome }} is-active{{ end }}" href="{{ site.Home.RelPermalink }}"{{ if .IsHome }} aria-current="page"{{ end }}>
   {{ partial "icon.html" (dict "name" "home") }}<span>Inicio</span></a></li>
 {{- range hugo.Data.categories }}
   {{- $active := eq $current .id }}

@@ -2,7 +2,7 @@
 title: Icarus
 description: Mundo celeste sobre Devias al que solo se entra con alas o montura voladora. Hogar del Phoenix of Darkness.
 weight: 9
-seasons: [s21, s20]
+seasons: [s22, s21, s20]
 status: demo
 updated: "2026-09"
 tags: [cielo, alas, dinorant, phoenix of darkness, loch's feather, lost tower]
@@ -37,16 +37,29 @@ Es uno de los mapas más duros de la etapa clásica y el lugar donde vive el **P
 
 ## Monstruos
 
-| Monstruo | Nivel | Daño | Defensa | Tasa de defensa |
-|---|---|---|---|---|
-| Alquamos | 75 | 255 – 290 | 195 | 125 |
-| Mega Crust | Pendiente | Pendiente | Pendiente | Pendiente |
-| Queen Rainer | Pendiente | Pendiente | Pendiente | Pendiente |
-| Drakan | Pendiente | Pendiente | Pendiente | Pendiente |
-| Alpha Crust | Pendiente | Pendiente | Pendiente | Pendiente |
-| Phantom Knight | Pendiente | Pendiente | Pendiente | Pendiente |
-| Great Drakan | 100 | 670 – 760 | 500 | 305 |
-| **Phoenix of Darkness** (jefe) | 108 | 1.100 – 1.200 | 600 | 350 |
+| Monstruo | Nivel | Vida | Daño | Defensa | Tasa de defensa |
+|---|---|---|---|---|---|
+| Alquamos | 75 | 11.500 | 255 – 290 | 195 | 125 |
+| Mega Crust | 78 | 15.000 | 270 – 320 | 210 | 140 |
+| Queen Rainer | 82 | 19.000 | 305 – 350 | 230 | 160 |
+| Drakan | 86 | 29.000 | 425 – 480 | 305 | 210 |
+| Alpha Crust | 92 | 34.500 | 489 – 540 | 360 | 240 |
+| Phantom Knight | 96 | 41.000 | 560 – 610 | 425 | 270 |
+| Great Drakan | 100 | 50.000 | 650 – 700 | 495 | 305 |
+| **Phoenix of Darkness** (jefe) | 108 | 95.000 | 950 – 1.000 | 600 | 350 |
+
+{{< nota >}}Estadísticas de las versiones clásicas del juego. Otras fuentes dan cifras algo más altas para el Great Drakan (670 – 760 de daño) y el Phoenix of Darkness (1.100 – 1.200).{{< /nota >}}
+
+### Cómo es cada uno
+
+- **Alquamos:** guerrero celestial que el dios Lugard hizo bajar de una constelación para proteger los cielos.
+- **Mega Crust:** criatura de cuerpo y alas de metal que patrulla el camino del cielo y se alimenta absorbiendo energía y vida.
+- **Queen Rainer:** sacerdotisa de la diosa de la tormenta, condenada a vagar por el camino del cielo por romper las normas de su orden.
+- **Drakan:** especie de dragón que vive en el camino del cielo y en las salas de Icarus.
+- **Alpha Crust:** forma potenciada del Mega Crust: al absorber energía brilla y pega más fuerte, y cuando agota a su presa vuelve a ser un Mega Crust.
+- **Phantom Knight:** espíritus de caballeros caídos en el camino del cielo, creados por Lugard a partir de almas humanas.
+- **Great Drakan:** un Drakan que ha vivido unos 50 años. Lo rodea un aura rojiza que se oscurece con la edad.
+- **Phoenix of Darkness:** el ave que monta la reina de la noche, guardiana del camino del cielo. Cargada de energía oscura, ataca con ondas eléctricas.
 
 ## Drops destacados
 
@@ -60,8 +73,9 @@ Desde la Season 15 EP2 existe **Crimson Flame Icarus**, una versión elemental d
 
 ## Fuentes
 
+- [Guía Mu Online · Mapa Icarus](https://guiamuonline.com/mapas-mu-online/mapas-level-normal/mapa-icarus)
+- [Guía Mu Online · Monstruos de Icarus](https://guiamuonline.com/monstruos-mu-online/monstruos-level-normal/icarus)
 - [MU Online Fanz · Icarus](https://muonlinefanz.com/tools/maps/data/mapdb/Icarus.php)
 - [Guía Mu Online · Mapa Icarus](https://guiamu.com/mapas-mu-online/mapas-level-normal/mapa-icarus-1.htm)
 - [Guías MU · Monstruos de Icarus](https://guiasmu.com/tag/icarus/)
 - [Almacén Gamer TV · Icarus](https://almacengamertv.com/icarus/)
-- [Guía Mu Online · Crimson Flame Icarus](https://www.guiamuonline.com/crimson-flame-icarus-mapa)

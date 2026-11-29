@@ -6,7 +6,7 @@
   <nav class="guide-top" aria-label="Ruta">
     <a class="back" href="{{ .Parent.RelPermalink }}" data-back>{{ partial "icon.html" (dict "name" "back") }} Volver al catálogo</a>
     <ol class="crumbs">
-      <li><a href="{{ "/" | relURL }}">Inicio</a></li>
+      <li><a href="{{ site.Home.RelPermalink }}">Inicio</a></li>
       <li><a href="{{ .Parent.RelPermalink }}">{{ $c.label }}</a></li>
       <li aria-current="page">{{ .Title }}</li>
     </ol>

@@ -3,13 +3,13 @@ baseURL = "http://localhost:1313/"
 locale = "es-ES"
 defaultContentLanguage = "es"
 title = "MU Kirtash"
-disableKinds = ["taxonomy", "term", "rss", "sitemap"]
+disableKinds = ["taxonomy", "term", "rss"]
 enableRobotsTXT = true
 
 [params]
   subtitle = "Guías · Database · Community"
   description = "Base de conocimiento de MU Online: personajes, skills, quests, eventos, mapas, monstruos, items y sistemas."
-  defaultSeason = "s21"
+  defaultSeason = "s22"
   homeGroupLimit = 6
   quickFilters = ["personajes", "eventos", "mapas", "items"]
   version = "0.2"
@@ -27,3 +27,7 @@ enableRobotsTXT = true
 [markup.tableOfContents]
   startLevel = 2
   endLevel = 2
+
+[sitemap]
+  changeFreq = "weekly"
+  filename = "sitemap.xml"

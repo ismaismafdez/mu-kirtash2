@@ -1,4 +1,7 @@
 # Orden = orden en el selector. El id se usa en el campo "seasons" de cada guía.
+- id: s22
+  label: Season 22
+  short: S22
 - id: s21
   label: Season 21
   short: S21

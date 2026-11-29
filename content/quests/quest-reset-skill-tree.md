@@ -2,7 +2,7 @@
 title: Resetear el Master Skill Tree
 description: Misiones del Shadow Phantom Soldier para conseguir los Scroll of Oblivion, que devuelven los puntos del Master Skill Tree por categoría o todos a la vez.
 weight: 15
-seasons: [s21, s20]
+seasons: [s22, s21, s20]
 status: demo
 updated: "2026-09"
 tags: [reset, skill tree, master skill tree, oblivion, green ink, blue ink, red ink, parchment of soul, deleting memory, last chance]
@@ -31,7 +31,7 @@ Todas las misiones consisten en conseguir **tintas** de un color y **Parchment o
 
 | Objeto | Monstruo | Mapa |
 |---|---|---|
-| Green Ink | Warrior Berserker | Pendiente |
+| Green Ink | Warrior Berserker | Kanturu 3 |
 | Blue Ink | Sapi Queen | Swamp of Peace |
 | Red Ink | Bloody Orc | Aida 2 |
 | Parchment of Soul | Dark Mammoth | La Cleon |
@@ -62,4 +62,4 @@ Cada pergamino reinicia una parte del árbol:
 
 ## Fuentes
 
-- [Guía Mu Online · Quest Skill Tree Reset Points](https://www.guiamuonline.com/quest-skill-tree-reset-points)
+- [Guía Mu Online · Quest Skill Tree Reset Points](https://guiamuonline.com/quest-mu-online/quest-skill-tree-reset-points)

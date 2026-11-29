@@ -61,4 +61,4 @@ Al completar la segunda misión recibes experiencia y **un premio al azar**:
 
 ## Fuentes
 
-- [Guía Mu Online · Quest al Azar](https://www.guiamuonline.com/quest-mu-online/quest-al-azar)
+- [Guía Mu Online · Quest al Azar](https://guiamuonline.com/quest-mu-online/quest-al-azar)

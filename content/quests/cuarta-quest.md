@@ -2,9 +2,9 @@
 title: 4.ª Quest de Evolución
 description: Cuarta evolución a nivel 800 con Cent en Lorencia. Tres etapas en el Área de Prueba, dos de ellas contra la propia Cent.
 weight: 5
-seasons: [s21, s20]
+seasons: [s22, s21, s20]
 status: demo
-updated: "2026-09"
+updated: "2026-11"
 tags: [cuarta quest, 4ta quest, cent, sent, lorencia, area de prueba, cuarta clase, scroll of oblivion]
 stats:
   - label: Nivel requerido
@@ -35,15 +35,17 @@ La cuarta quest la da **Cent**, una de las doce sacerdotisas de la luz y caballe
 | Etapa | Objetivo |
 |---|---|
 | 1. Examen de calificación | Derrotar a Cent |
-| 2. Nueva batalla (1) | Sobrevivir un tiempo limitado cazando 5 Deep Dungeon Cyclops, 5 Deep Dungeon Larva y 5 Deep Dungeon Skeleton Warrior |
+| 2. Nueva batalla (1) | Cazar en **1 minuto** 5 Deep Dungeon Cyclops, 5 Deep Dungeon Ghost y 5 Deep Dungeon Skeleton Warrior |
 | 3. Nueva batalla (2) | Derrotar de nuevo a Cent, que ahora usa habilidades extra con frecuencia |
 
-3. Tras cada etapa, habla con Cent para completarla.
+3. Tras cada etapa, habla con Cent para completarla. En la etapa 2, Cent aparece solo al terminar el tiempo y la misión.
+
+El progreso se guarda: si sales del Área de Prueba (por ejemplo, a Lorencia), al volver sigues donde lo dejaste.
 
 ### En party
 
 - Se puede hacer en grupo. Cuando un miembro pide entrar al Área de Prueba, entra todo el party.
-- Los personajes de nivel 750 a 799 pueden entrar y ayudar, pero no completan la quest.
+- Hace falta nivel 750 para entrar en la zona de calificación. Los personajes de nivel 750 a 799 pueden entrar y ayudar, pero no completan la quest.
 - Cada miembro debe completar las etapas **en orden**: si alguien no ha terminado la etapa 1, no recibe la etapa 2 aunque el grupo la complete.
 
 ## Recompensas
@@ -52,12 +54,15 @@ La cuarta quest la da **Cent**, una de las doce sacerdotisas de la luz y caballe
 |---|---|
 | 1 | 20 puntos de estadística |
 | 2 | 30 puntos de estadística |
-| 3 | 50 puntos de estadística, cuarta clase y Scroll of Gray Oblivion |
+| 3 | 50 puntos de estadística, cuarta clase (nuevo aspecto), Master Skill Tree mejorado y Scroll of Gray Oblivion |
+
+En total, **100 puntos** de estadística.
 
 El Scroll of Gray Oblivion se recibe en el **Gremory Case**.
 
 ## Fuentes
 
+- [Guía Mu Online · 4ta Quest de Evolución](https://guiamuonline.com/quest-mu-online/4ta-quest-de-evolucion)
 - [Guía Mu Online · 4ta Quest (Rune Wizard)](https://www.guiamuonline.com/season14-updates/rune-wizard-4ta-quest)
 - [Guías de Dragon Mu · Cuarta Quest](https://guias.dragonmuonline.com/cuarta-quest-de-evolucion/)
 - [Almacén Gamer TV · Cuarta evolución](https://almacengamertv.com/cuarta-evolucion/)
